@@ -47,6 +47,19 @@ categories:
 #   pairs         hand-picked products to recommend first (the "Pairs well with" card rotates through the first three)
 #   flag          optional ribbon on the card cover, e.g. NEW or BESTSELLER
 products:
+  - id: aera
+    name: AERA Lab
+    tagline: 12 Procedural Effects for Any Object
+    superhive: aera-lab-procedural-effects
+    category: gn
+    kind: Add-on
+    blender: "5.0–5.3"
+    summary: Twelve effects that rebuild your own models in real geometry, from porcelain mended with gold, burning shards and a lava crust to cut gems, scales, thorns and turning gears, each one modifier with a seamless loop.
+    badges: [12 effects, Real geometry, Seamless loops]
+    pairs: [freezing-effect, procedural-generator-bundle, atmoslab]
+    flag: NEW
+    status: draft
+
   - id: ocean-lab
     name: OceanLab
     tagline: Realistic Ocean with Live Interaction
