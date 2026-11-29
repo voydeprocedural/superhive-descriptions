@@ -58,7 +58,7 @@ products:
     badges: [12 effects, Real geometry, Seamless loops]
     pairs: [freezing-effect, procedural-generator-bundle, atmoslab]
     flag: NEW
-    status: draft
+    status: published
 
   - id: ocean-lab
     name: OceanLab
