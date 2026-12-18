@@ -47,6 +47,18 @@ categories:
 #   pairs         hand-picked products to recommend first (the "Pairs well with" card rotates through the first three)
 #   flag          optional ribbon on the card cover, e.g. NEW or BESTSELLER
 products:
+  - id: nodesbetter
+    name: NodesBetter
+    tagline: Build, Fix & Improve Geometry Nodes, with Live Previews
+    superhive: nodesbetter
+    category: gn
+    kind: Add-on
+    blender: "5.0+"
+    summary: 70 ready trees worked out on your own objects, 103 ideas for the next step shown as pictures, one-click fixes and clean-up for the trees you have, a live picture above every node, and 125 ready node groups.
+    badges: [70 ready trees, "What next? in pictures", One-click fixes]
+    pairs: [terrain-lab, metropol, grounded]
+    flag: NEW
+    status: draft
   - id: aera
     name: AERA Lab
     tagline: 12 Procedural Effects for Any Object
