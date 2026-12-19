@@ -86,6 +86,14 @@ def image_size(url):
     return SIZES[url]
 
 
+def loop_size(name):
+    """Pixel size of a loop: site/media/<name>.mp4, with the picture shown before it plays in <name>.webp."""
+    for end in (".mp4", ".webp"):
+        if not (ROOT / "site" / "media" / f"{name}{end}").exists():
+            sys.exit(f"loop {name}: site/media/{name}{end} does not exist")
+    return image_size(f"{PAGES_BASE}media/{name}.webp")
+
+
 def pairs(items):
     """`- Name: text` (or `- [Name, text]`) entries as (name, text) tuples."""
     out = []
@@ -194,6 +202,7 @@ def build(catalog):
                       keep_trailing_newline=True)
     env.filters["md"] = md
     env.globals["image_size"] = image_size
+    env.globals["loop_size"] = loop_size
     safe = lambda d: {k: Markup(v) if isinstance(v, str) else v for k, v in d.items()}
     footer_links = [("voydeprocedural.com", store["website"]), ("All products", store["superhive"])]
     footer_links += [(name.upper() if name == "x" else name.capitalize(), url) for name, url in store["socials"].items()]

@@ -30,7 +30,10 @@
 {%- endmacro -%}
 
 {%- macro media(m) -%}
-{%- if m.get("youtube") %}
+{%- if m.get("loop") %}
+{%- set wh = loop_size(m.loop) %}
+<iframe src="{{ base }}w/loop.html?v={{ m.loop }}" title="{{ m.alt }}" width="{{ wh[0] // 2 }}" height="{{ wh[1] // 2 }}" allowfullscreen loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:{{ wh[0] }} / {{ wh[1] }};border:0;border-radius:{{ z.radius_card }};overflow:hidden;background-color:{{ c.bg }};"></iframe>
+{%- elif m.get("youtube") %}
 <div style="position:relative;width:100%;height:0;padding-bottom:56.25%;overflow:hidden;border-radius:{{ z.radius_card }};border:1px solid {{ c.line }};background-color:#000000;"><iframe src="https://www.youtube.com/embed/{{ m.youtube }}?rel=0&amp;playsinline=1" title="{{ m.get("alt") or p.name }}" width="960" height="540" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
 {%- else %}
 {%- set wh = image_size(m.src) %}
@@ -47,7 +50,7 @@
 <div style="padding:13px {{ z.pad }};background-color:{{ c.strip }};border-bottom:1px solid {{ c.line }};font-family:{{ f.mono }};font-size:11px;letter-spacing:2.5px;color:{{ c.dim }};"><span style="color:{{ c.brand_bright }};">&#9670; VOYDE PROCEDURAL</span>&nbsp; / &nbsp;{{ p.kind | upper }}&nbsp; / &nbsp;BLENDER {{ p.blender }}</div>
 
 <div style="padding:44px {{ z.pad }} 6px;background-color:{{ c.bg }};background-image:radial-gradient(circle at 88% 0%,{{ c.glow }},rgba(155,48,255,0) 58%),linear-gradient({{ c.grid }} 1px,rgba(0,0,0,0) 1px),linear-gradient(90deg,{{ c.grid }} 1px,rgba(0,0,0,0) 1px);background-size:auto,44px 44px,44px 44px;">
-<div style="margin:0;padding:0;font-family:{{ f.display }};font-weight:400;font-size:72px;line-height:0.9;letter-spacing:1px;color:{{ c.heading }};">{{ p.name }}</div>
+<div style="margin:0;padding:0;font-family:{{ f.display }};font-weight:400;{% if d.get("long_name") %}font-size:62px;font-size:min(72px,16vw);{% else %}font-size:72px;{% endif %}line-height:0.9;letter-spacing:1px;color:{{ c.heading }};">{{ p.name }}</div>
 <div style="margin:8px 0 0;font-family:{{ f.display }};font-size:34px;line-height:1;letter-spacing:1px;color:{{ c.brand_bright }};">{{ p.tagline }}</div>
 <p style="margin:26px 0 14px;font-size:19px;line-height:1.5;font-weight:600;color:{{ c.heading }};">{{ d.headline | md }}</p>
 {{- paragraphs(d.intro) }}

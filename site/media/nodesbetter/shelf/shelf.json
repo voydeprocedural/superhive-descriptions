@@ -1,0 +1,1082 @@
+{
+ "groups": [
+  {
+   "name": "Ready Trees",
+   "count": 70,
+   "sections": [
+    {
+     "name": "Along a Curve",
+     "sheet": "sheet-0",
+     "across": 5,
+     "items": [
+      [
+       "tree-tube",
+       "Tube",
+       "A round pipe along the curve"
+      ],
+      [
+       "tree-rope",
+       "Rope",
+       "Strands twisted round each other"
+      ],
+      [
+       "tree-fence",
+       "Fence",
+       "Posts that stand upright along the curve, with rails between them"
+      ],
+      [
+       "tree-solid",
+       "Solid from Outline",
+       "The closed curve filled and made thick, with a round rim"
+      ],
+      [
+       "tree-vine",
+       "Vine",
+       "A stem that wanders along the curve, with leaves all round it"
+      ],
+      [
+       "tree-stairs",
+       "Steps along the Curve",
+       "Level treads along the curve: a flat path makes a boardwalk, a spiral a spiral staircase"
+      ],
+      [
+       "tree-chain",
+       "Chain",
+       "Links hooked into each other, every other one turned"
+      ],
+      [
+       "tree-beads",
+       "Beads",
+       "Balls threaded on the curve, every other one small"
+      ],
+      [
+       "tree-ribbon",
+       "Twisted Ribbon",
+       "A flat band that turns on its way"
+      ],
+      [
+       "tree-lights",
+       "String Lights",
+       "A wire with bulbs hanging from it"
+      ],
+      [
+       "tree-spring",
+       "Spring",
+       "A wire wound round the curve"
+      ],
+      [
+       "tree-railway",
+       "Railway",
+       "Two rails on sleepers and a bed of gravel"
+      ],
+      [
+       "tree-cables",
+       "Cable Bundle",
+       "Many cables that run together, each on its own way"
+      ],
+      [
+       "tree-tendrils",
+       "Roots and Tendrils",
+       "One thick bundle that opens into many thin ends"
+      ],
+      [
+       "tree-tentacle",
+       "Tentacle",
+       "Thick at the start, a point at the end, with two rows of suckers"
+      ],
+      [
+       "tree-road",
+       "Road",
+       "A road with kerbs and a dashed line down the middle"
+      ],
+      [
+       "tree-pipe",
+       "Pipeline",
+       "A pipe with a bolted flange at every joint"
+      ],
+      [
+       "tree-bridge",
+       "Rope Bridge",
+       "Planks on two ropes, with ropes to hold on to"
+      ],
+      [
+       "tree-twisted-bar",
+       "Twisted Bar",
+       "A square bar turned along its way, like wrought iron"
+      ],
+      [
+       "tree-dashes",
+       "Dashes",
+       "The line cut into even dashes"
+      ],
+      [
+       "tree-bunting",
+       "Bunting",
+       "Little flags in three colours on a string"
+      ],
+      [
+       "tree-barbed",
+       "Barbed Wire",
+       "Two twisted wires with barbs between them"
+      ],
+      [
+       "tree-lines",
+       "Lines Side by Side",
+       "Copies of the curve beside each other, like the lines of a score"
+      ],
+      [
+       "tree-wave-line",
+       "Wavy Line",
+       "The curve swings from side to side"
+      ],
+      [
+       "tree-grow",
+       "Grows along the Curve",
+       "The line draws itself: it grows with time and starts again"
+      ]
+     ]
+    },
+    {
+     "name": "On a Surface",
+     "sheet": "sheet-1",
+     "across": 4,
+     "items": [
+      [
+       "tree-scatter",
+       "Scatter Copies",
+       "Copies all over the surface, evenly apart, each of its own size"
+      ],
+      [
+       "tree-grass",
+       "Grass on Top",
+       "Bent blades of grass wherever the surface looks up"
+      ],
+      [
+       "tree-blocks",
+       "Blocks at Random",
+       "Faces pushed out to different heights: a city, a machine, a rough wall"
+      ],
+      [
+       "tree-snow",
+       "Snow on Top",
+       "A soft, thick cover on everything that looks up, with rounded rims"
+      ],
+      [
+       "tree-wireframe",
+       "Wireframe",
+       "Every edge becomes a round bar, every corner a joint"
+      ],
+      [
+       "tree-voxels",
+       "Voxels",
+       "The shape built from small cubes"
+      ],
+      [
+       "tree-shell",
+       "Eroded Shell",
+       "Eaten away in patches until only a thick, holey shell is left"
+      ],
+      [
+       "tree-edges",
+       "Glowing Edges",
+       "A thin tube along every sharp edge: neon lines, trims, rails"
+      ],
+      [
+       "tree-disintegrate",
+       "Blown Away",
+       "It breaks into flakes that fly off: animate Amount from 0 to 1"
+      ],
+      [
+       "tree-veins",
+       "Veins",
+       "Roots that climb over the surface and flow together, thicker the further they run"
+      ],
+      [
+       "tree-spikes",
+       "Spikes",
+       "Spikes standing out all over, like a sea urchin or a cactus"
+      ],
+      [
+       "tree-moss",
+       "Moss Patches",
+       "Little cushions that grow in patches, big in the middle and small at the rim"
+      ],
+      [
+       "tree-wrap",
+       "Wrapped in String",
+       "One long string wound round it from bottom to top"
+      ],
+      [
+       "tree-panels",
+       "Panels",
+       "Every face becomes a sunken panel with a frame"
+      ],
+      [
+       "tree-molecule",
+       "Balls and Sticks",
+       "A ball on every corner, a thin stick along every edge"
+      ],
+      [
+       "tree-honeycomb",
+       "Honeycomb Cage",
+       "The surface as a light cage of many-sided cells"
+      ]
+     ]
+    },
+    {
+     "name": "Objects",
+     "sheet": "sheet-2",
+     "across": 4,
+     "items": [
+      [
+       "tree-spiral-stairs",
+       "Spiral Staircase",
+       "Steps round a pole, with a railing"
+      ],
+      [
+       "tree-brick-wall",
+       "Brick Wall",
+       "Bricks laid in rows, with mortar between them and straight ends"
+      ],
+      [
+       "tree-floor",
+       "Plank Floor",
+       "Floorboards of three woods, every row shifted"
+      ],
+      [
+       "tree-hex-tiles",
+       "Hexagon Tiles",
+       "Six-sided tiles, some of them higher, some of them lit"
+      ],
+      [
+       "tree-bookshelf",
+       "Bookshelf",
+       "Shelves full of books of every size and colour"
+      ],
+      [
+       "tree-truss",
+       "Truss Beam",
+       "A light beam of steel tubes, as on a stage or a crane"
+      ],
+      [
+       "tree-dome",
+       "Geodesic Dome",
+       "A dome of triangles: struts, joints and panes"
+      ],
+      [
+       "tree-basket",
+       "Woven Basket",
+       "Bands woven over and under the ribs, with a thick rim"
+      ],
+      [
+       "tree-gear",
+       "Gear",
+       "A toothed wheel with a hub and holes; it can turn"
+      ],
+      [
+       "tree-rock",
+       "Rock",
+       "A rock cut flat by chance on many sides, rough close up"
+      ],
+      [
+       "tree-flower",
+       "Flower",
+       "Petals in rings round a full middle, on a bent stem"
+      ],
+      [
+       "tree-living-grid",
+       "Living Grid",
+       "Blocks that rise and fall in rings, coloured by their height"
+      ],
+      [
+       "tree-gyroscope",
+       "Gyroscope",
+       "Rings inside rings, each turning its own way round a glowing core"
+      ],
+      [
+       "tree-golden-spiral",
+       "Golden Spiral",
+       "Balls laid out like the seeds of a sunflower, coloured from the middle outward"
+      ],
+      [
+       "tree-flow-lines",
+       "Flow Lines",
+       "Hundreds of lines that run together like hair in water"
+      ]
+     ]
+    },
+    {
+     "name": "Shape",
+     "sheet": "sheet-3",
+     "across": 4,
+     "items": [
+      [
+       "tree-rough",
+       "Rough It Up",
+       "Bumps from noise: hills on a plane, a rock from a ball"
+      ],
+      [
+       "tree-terraces",
+       "Terraces",
+       "Slopes cut into level steps, like rice fields"
+      ],
+      [
+       "tree-twist",
+       "Twist",
+       "Wrung like a towel along its longest side"
+      ],
+      [
+       "tree-pieces",
+       "Pulled Apart",
+       "Every face drifts off on its own, turned a little"
+      ],
+      [
+       "tree-bend",
+       "Bend",
+       "Curled into an arc along its longest side"
+      ],
+      [
+       "tree-round",
+       "Round It Off",
+       "Subdivided and smoothed: every corner becomes soft"
+      ],
+      [
+       "tree-blob",
+       "Melted into One",
+       "Everything grown together into one soft skin"
+      ],
+      [
+       "tree-waves",
+       "Waves",
+       "Waves that run through it, moving with time"
+      ],
+      [
+       "tree-taper",
+       "Taper",
+       "Narrow at the top, wide at the foot"
+      ],
+      [
+       "tree-melt",
+       "Melting",
+       "It sinks and spreads like warm wax: animate Amount"
+      ]
+     ]
+    },
+    {
+     "name": "Copies",
+     "sheet": "sheet-4",
+     "across": 2,
+     "items": [
+      [
+       "tree-circle",
+       "In a Circle",
+       "Copies round a circle, each facing outward"
+      ],
+      [
+       "tree-row",
+       "In a Row",
+       "Copies one beside the other"
+      ],
+      [
+       "tree-grid",
+       "In a Grid",
+       "Rows and columns of copies"
+      ],
+      [
+       "tree-spiral",
+       "Up a Spiral",
+       "Copies that climb round a spiral, smaller to the top"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nodes",
+   "count": 125,
+   "sections": [
+    {
+     "name": "Falloffs and Masks",
+     "sheet": "sheet-5",
+     "across": 5,
+     "items": [
+      [
+       "node-sphere-falloff",
+       "Sphere Falloff",
+       "1 inside a sphere, fading to 0 at its edge"
+      ],
+      [
+       "node-box-falloff",
+       "Box Falloff",
+       "1 inside a box, fading to 0 at its sides"
+      ],
+      [
+       "node-cylinder-falloff",
+       "Cylinder Falloff",
+       "1 inside an upright cylinder, fading to 0 at its side, top and bottom"
+      ],
+      [
+       "node-linear-falloff",
+       "Linear Falloff",
+       "0 at Start, rising to 1 at End, along the line between them"
+      ],
+      [
+       "node-object-falloff",
+       "Object Falloff",
+       "1 near an object (its origin), fading to 0 at Radius: move the object to move it"
+      ],
+      [
+       "node-surface-falloff",
+       "Surface Falloff",
+       "1 on the surface of an object's mesh, fading to 0 at Distance from it"
+      ],
+      [
+       "node-curve-falloff",
+       "Curve Falloff",
+       "1 along a curve object, fading to 0 at Distance from it"
+      ],
+      [
+       "node-noise-mask",
+       "Noise Mask",
+       "Patches of 1 and 0 from noise: Threshold sets how much is 1, Softness their edges"
+      ],
+      [
+       "node-wave-mask",
+       "Wave Mask",
+       "Parallel bands of 1 and 0 along Direction"
+      ],
+      [
+       "node-height-mask",
+       "Height Mask",
+       "1 between a lowest and a highest height, fading to 0 outside"
+      ],
+      [
+       "node-slope-mask",
+       "Slope Mask",
+       "1 where the surface is as steep as you choose (0 degrees: flat ground)"
+      ],
+      [
+       "node-checker-mask",
+       "Checker Mask",
+       "A 3D checkerboard of 1 and 0"
+      ],
+      [
+       "node-rings-mask",
+       "Rings Mask",
+       "Rings of 1 and 0 around a centre"
+      ],
+      [
+       "node-combine-masks",
+       "Combine Masks",
+       "Two masks into one: add, subtract, multiply, lighter, darker or difference"
+      ],
+      [
+       "node-mask-contrast",
+       "Mask Contrast",
+       "Harder or softer mask edges, and where the middle grey lands"
+      ],
+      [
+       "node-smooth-mask",
+       "Smooth Mask",
+       "Blurs a mask over the mesh so its edges spread out"
+      ],
+      [
+       "node-mask-steps",
+       "Mask Steps",
+       "Cuts a smooth mask into flat steps"
+      ],
+      [
+       "node-image-mask",
+       "Image Mask",
+       "A mask from an image's brightness, by the UV map, or seen from above"
+      ]
+     ]
+    },
+    {
+     "name": "Selection",
+     "sheet": "sheet-6",
+     "across": 5,
+     "items": [
+      [
+       "node-select-by-direction",
+       "Select by Direction",
+       "Selects what faces a direction (up by default), within an angle"
+      ],
+      [
+       "node-select-by-height",
+       "Select by Height",
+       "Selects what lies between a lowest and a highest height"
+      ],
+      [
+       "node-select-every-nth",
+       "Select Every Nth",
+       "Selects every Nth element: 2 selects every other one"
+      ],
+      [
+       "node-select-random",
+       "Select Random",
+       "Selects a random part of the elements: Probability sets how much"
+      ],
+      [
+       "node-select-by-face-size",
+       "Select by Face Size",
+       "Selects faces with an area between a smallest and a largest size"
+      ],
+      [
+       "node-select-border",
+       "Select Border",
+       "Selects the open border of a mesh (edges with one face, and their points)"
+      ],
+      [
+       "node-select-near-object",
+       "Select Near Object",
+       "Selects what is closer to an object's surface than Distance"
+      ],
+      [
+       "node-select-in-box",
+       "Select in Box",
+       "Selects what is inside a box"
+      ],
+      [
+       "node-select-in-sphere",
+       "Select in Sphere",
+       "Selects what is inside a sphere"
+      ],
+      [
+       "node-grow-selection",
+       "Grow Selection",
+       "Makes a selection bigger by a number of steps over the mesh"
+      ],
+      [
+       "node-shrink-selection",
+       "Shrink Selection",
+       "Makes a selection smaller by a number of steps from its edge"
+      ],
+      [
+       "node-select-small-islands",
+       "Select by Island Size",
+       "Selects the separate parts of a mesh with fewer (or more) faces than a count"
+      ],
+      [
+       "node-select-facing",
+       "Select Facing Object",
+       "Selects what faces an object, like the side a camera or a light sees"
+      ],
+      [
+       "node-select-inside-object",
+       "Select Inside Object",
+       "Selects what is inside a closed mesh object: cut, hide or colour by a shape"
+      ],
+      [
+       "node-select-by-value",
+       "Select by Value",
+       "Selects where a value lies between Min and Max: turn any mask into a selection"
+      ],
+      [
+       "node-select-top-part",
+       "Select Top Part",
+       "Selects the highest part of the shape, by a fraction of its height: caps, tips, peaks"
+      ],
+      [
+       "node-select-sharp-edges",
+       "Select Sharp Edges",
+       "Selects the edges sharper than Angle: for bevels, seams, edge extrusions"
+      ]
+     ]
+    },
+    {
+     "name": "Fields",
+     "sheet": "sheet-7",
+     "across": 4,
+     "items": [
+      [
+       "node-normalize-values",
+       "Normalize Values",
+       "Rescales any value so its lowest is 0 and its highest is 1 on this geometry"
+      ],
+      [
+       "node-random-per-piece",
+       "Random per Piece",
+       "One random value for every loose part of a mesh or every curve"
+      ],
+      [
+       "node-random-direction-per-piece",
+       "Random Direction per Piece",
+       "One random direction for every loose part: for scattering pieces of a break"
+      ],
+      [
+       "node-cells-mask",
+       "Cells Mask",
+       "Cells like cracked mud or stone tiles: a random value per cell and their borders"
+      ],
+      [
+       "node-edge-wear-mask",
+       "Edge Wear Mask",
+       "1 on outer edges and corners, where paint wears off first"
+      ],
+      [
+       "node-cavity-mask",
+       "Cavity Mask",
+       "1 in hollows, cracks and inner corners, where dirt gathers"
+      ],
+      [
+       "node-facing-mask",
+       "Facing Mask",
+       "1 where the surface faces a direction (up: where snow or dust settles), fading softly"
+      ],
+      [
+       "node-sharp-edges-mask",
+       "Sharp Edges Mask",
+       "1 on edges sharper than Angle: for bevels, wear or selecting hard edges"
+      ],
+      [
+       "node-downhill-direction",
+       "Downhill Direction",
+       "The way water would run down the surface at every point (flat ground: none)"
+      ],
+      [
+       "node-direction-to-object",
+       "Direction to Object",
+       "The way to an object from every point, and how far it is"
+      ],
+      [
+       "node-bounds-gradient",
+       "Bounds Gradient",
+       "0 on one side of the shape to 1 on the other, along an axis"
+      ],
+      [
+       "node-radial-gradient",
+       "Radial Gradient",
+       "0 at a centre to 1 at the point of the shape farthest from it"
+      ],
+      [
+       "node-vector-noise",
+       "Vector Noise",
+       "A random direction that changes smoothly over space: plug it into an Offset"
+      ],
+      [
+       "node-near-geometry-mask",
+       "Near Geometry Mask",
+       "1 close to another geometry (its surface, or its points), fading at Distance"
+      ],
+      [
+       "node-spiral-mask",
+       "Spiral Mask",
+       "Spiral arms of 1 and 0 around a centre, like a galaxy or a snail shell"
+      ]
+     ]
+    },
+    {
+     "name": "Deform",
+     "sheet": "sheet-8",
+     "across": 5,
+     "items": [
+      [
+       "node-bend",
+       "Bend",
+       "Bends the shape along an axis into an arc, like a bent tube; Angle is the whole turn"
+      ],
+      [
+       "node-twist",
+       "Twist",
+       "Twists the shape around an axis; Angle is the turn from one end to the other"
+      ],
+      [
+       "node-taper",
+       "Taper",
+       "Narrows the shape toward one end of an axis, like a cone or a spire"
+      ],
+      [
+       "node-stretch",
+       "Stretch",
+       "Stretches or squashes the shape along an axis, keeping its volume if you like"
+      ],
+      [
+       "node-slant",
+       "Slant",
+       "Leans the shape over, the higher the further, like a sheared box"
+      ],
+      [
+       "node-inflate",
+       "Inflate",
+       "Pushes the surface out along its normals (negative: shrinks it in)"
+      ],
+      [
+       "node-wave-deform",
+       "Wave Deform",
+       "Rolls the shape into waves; animate Phase to make them travel"
+      ],
+      [
+       "node-ripple",
+       "Ripple",
+       "Rings of waves spreading from a centre, like a drop in water, fading at Radius"
+      ],
+      [
+       "node-spherify",
+       "Spherify",
+       "Rounds the shape into a ball around a centre; Factor 0.5 is halfway"
+      ],
+      [
+       "node-noise-displace",
+       "Noise Displace",
+       "Roughens the shape with noise, along its normals or in every direction"
+      ],
+      [
+       "node-bulge",
+       "Bulge",
+       "Swells the shape out around a point (negative Strength pinches it in)"
+      ],
+      [
+       "node-object-push",
+       "Object Push",
+       "Pushes the shape away from an object you move (negative Strength pulls it in)"
+      ],
+      [
+       "node-drop-to-ground",
+       "Drop to Ground",
+       "Lowers every loose part until its lowest point rests at Height"
+      ],
+      [
+       "node-smooth-shape",
+       "Smooth Shape",
+       "Smooths out bumps and sharp corners by averaging each point with its neighbours"
+      ],
+      [
+       "node-mirror",
+       "Mirror",
+       "Adds a mirrored copy across an axis and joins them at the seam"
+      ],
+      [
+       "node-image-displace",
+       "Image Displace",
+       "Raises the surface by an image's brightness: reliefs, embossed logos, height maps"
+      ],
+      [
+       "node-melt",
+       "Melt",
+       "Sinks the shape and spreads its foot like melting wax; animate Factor"
+      ]
+     ]
+    },
+    {
+     "name": "Mesh Tools",
+     "sheet": "sheet-9",
+     "across": 4,
+     "items": [
+      [
+       "node-wireframe",
+       "Wireframe",
+       "Turns every edge into a round bar, with balls on the corners: lattices, frames"
+      ],
+      [
+       "node-thicken",
+       "Thicken",
+       "Gives a thin surface real thickness along its normals, closed on both sides"
+      ],
+      [
+       "node-inset-faces",
+       "Inset Faces",
+       "Makes a smaller face inside every face, pushed in or out: windows, panels, tiles"
+      ],
+      [
+       "node-random-extrude",
+       "Random Extrude",
+       "Pushes random faces out by random heights: city blocks, sci-fi greebles"
+      ],
+      [
+       "node-voxelize",
+       "Voxelize",
+       "Rebuilds the shape from small cubes, like building blocks"
+      ],
+      [
+       "node-explode-pieces",
+       "Explode Pieces",
+       "Flies every loose piece out from a centre and spins it; animate Factor"
+      ],
+      [
+       "node-scale-pieces",
+       "Scale Pieces",
+       "Shrinks or grows every loose piece around its own middle: mosaics, gaps"
+      ],
+      [
+       "node-boundary-curve",
+       "Boundary Curve",
+       "The open edges of a mesh as curves: borders, rims, outlines of holes"
+      ],
+      [
+       "node-random-holes",
+       "Random Holes",
+       "Deletes random faces: worn grids, broken tiles, perforated panels"
+      ],
+      [
+       "node-random-color-per-piece",
+       "Random Color per Piece",
+       "Stores a random colour for every loose piece, for a material's Attribute node"
+      ],
+      [
+       "node-terraces",
+       "Terraces",
+       "Steps the shape into flat terraces of Step Height, like rice fields or a ziggurat"
+      ],
+      [
+       "node-shrinkwrap",
+       "Shrinkwrap",
+       "Snaps every point onto the nearest place of a target surface, with an Offset"
+      ],
+      [
+       "node-fit-to-size",
+       "Fit to Size",
+       "Scales anything to a size and puts it on the ground or in the middle: tidy imports"
+      ],
+      [
+       "node-flatten",
+       "Flatten",
+       "Presses the shape flat onto a plane across an axis (Factor: part way)"
+      ],
+      [
+       "node-remove-small-pieces",
+       "Remove Small Pieces",
+       "Deletes loose pieces with fewer faces than Min Faces: specks, leftovers, debris"
+      ]
+     ]
+    },
+    {
+     "name": "Arrays",
+     "sheet": "sheet-10",
+     "across": 4,
+     "items": [
+      [
+       "node-linear-array",
+       "Linear Array",
+       "Copies in a row; with Relative, Offset counts in the geometry's own size"
+      ],
+      [
+       "node-grid-array",
+       "Grid Array",
+       "Copies in rows and columns, and layers if Count Z is above 1"
+      ],
+      [
+       "node-radial-array",
+       "Radial Array",
+       "Copies around a circle, or along an arc when Angle is less than a full turn"
+      ],
+      [
+       "node-spiral-array",
+       "Spiral Array",
+       "Copies up a spiral staircase: Turns around, Height up"
+      ],
+      [
+       "node-curve-array",
+       "Array Along Curve",
+       "Copies spaced evenly along a curve, turned to follow it"
+      ],
+      [
+       "node-sphere-array",
+       "Sphere Array",
+       "Copies spread evenly over a sphere, facing out"
+      ],
+      [
+       "node-sunflower-array",
+       "Sunflower Array",
+       "Copies packed in a disc like sunflower seeds, growing toward the edge"
+      ],
+      [
+       "node-hex-array",
+       "Hex Grid Array",
+       "Copies on a honeycomb grid: every other row shifted by half a step"
+      ],
+      [
+       "node-rings-array",
+       "Rings Array",
+       "Copies on rings around a centre, each ring holding more than the one inside it"
+      ],
+      [
+       "node-random-transform",
+       "Random Transform",
+       "Moves, turns and scales every instance a little differently, so no two look alike"
+      ],
+      [
+       "node-faces-array",
+       "Instances on Faces",
+       "A copy in the middle of every face, standing on it, sized to it if you like"
+      ],
+      [
+       "node-edges-array",
+       "Instances on Edges",
+       "A copy on the middle of every edge, along it: posts, rails, struts"
+      ],
+      [
+       "node-pick-from-collection",
+       "Pick from Collection",
+       "Puts a random object of a collection on every point (or every instance's place)"
+      ],
+      [
+       "node-scale-by-mask",
+       "Scale by Mask",
+       "Sizes every instance by a mask or falloff: 1 gives Largest, 0 gives Smallest"
+      ],
+      [
+       "node-look-at",
+       "Look at Object",
+       "Turns every instance to face an object: move the object and they all follow it"
+      ],
+      [
+       "node-array-between-objects",
+       "Array Between Objects",
+       "Copies spaced evenly from one object to another: fence posts, stepping stones"
+      ]
+     ]
+    },
+    {
+     "name": "Curves",
+     "sheet": "sheet-11",
+     "across": 5,
+     "items": [
+      [
+       "node-tube",
+       "Tube",
+       "Turns a curve into a round tube: cables, pipes, vines; End Size tapers it"
+      ],
+      [
+       "node-ribbon",
+       "Ribbon",
+       "Turns a curve into a flat strip: roads, banners, leaves; Twist turns it along"
+      ],
+      [
+       "node-hanging-cable",
+       "Hanging Cable",
+       "A cable between two points that sags in the middle (negative Sag arcs it up)"
+      ],
+      [
+       "node-coil",
+       "Coil",
+       "A spring that winds around a curve: wires, vines around a branch, springs"
+      ],
+      [
+       "node-rope",
+       "Rope",
+       "A twisted rope of strands along a curve, ready as a mesh"
+      ],
+      [
+       "node-wave-along-curve",
+       "Wave Along Curve",
+       "Makes a curve wave from side to side; animate Phase to make the waves travel"
+      ],
+      [
+       "node-noise-curve",
+       "Noise Curve",
+       "Makes a curve wander and wobble with noise, for hand-drawn or natural lines"
+      ],
+      [
+       "node-smooth-curve",
+       "Smooth Curve",
+       "Smooths out kinks and jitter in a curve, keeping its ends in place"
+      ],
+      [
+       "node-taper-radius",
+       "Taper Radius",
+       "Sets the curve's radius from Start Radius to End Radius, for Curve to Mesh"
+      ],
+      [
+       "node-dashed-line",
+       "Dashed Line",
+       "Breaks a curve into dashes with gaps between them: road marks, stitches"
+      ],
+      [
+       "node-offset-curve",
+       "Offset Curve",
+       "Moves a flat curve sideways in its ground plane, like a parallel lane"
+      ],
+      [
+       "node-connect-nearest",
+       "Connect Nearest",
+       "Draws a line from every point to its nearest neighbours, if they are close enough"
+      ],
+      [
+       "node-drape-on-surface",
+       "Drape on Surface",
+       "Lays a curve (or anything) down onto a surface below it: paths, cables on ground"
+      ],
+      [
+       "node-solid-from-outline",
+       "Solid from Outline",
+       "Fills a closed flat curve and gives it thickness: logos, letters, cut shapes"
+      ],
+      [
+       "node-along-curve-mask",
+       "Along Curve Mask",
+       "A value from 0 at the start of every curve to 1 at its end, between Start and End"
+      ],
+      [
+       "node-cable-between-objects",
+       "Cable Between Objects",
+       "A sagging cable from one object to another: move the objects and it follows"
+      ],
+      [
+       "node-grow-curve",
+       "Grow Curve",
+       "Shows a curve growing from its start, with a pointed tip; animate Grow"
+      ]
+     ]
+    },
+    {
+     "name": "Debug",
+     "sheet": "sheet-12",
+     "across": 4,
+     "items": [
+      [
+       "node-show-normals",
+       "Show Normals",
+       "Draws the normals as short lines, from the faces or the points"
+      ],
+      [
+       "node-vector-arrows",
+       "Vector Arrows",
+       "An arrow on every point showing a direction field: its way and its length"
+      ],
+      [
+       "node-curve-direction",
+       "Curve Direction",
+       "Arrows along every curve showing which way it runs, start to end"
+      ],
+      [
+       "node-show-points",
+       "Show Points",
+       "A small ball on every point, so points show up in renders and close-ups"
+      ],
+      [
+       "node-show-bounds",
+       "Show Bounds",
+       "The bounding box as a wire box, and its size"
+      ],
+      [
+       "node-measure",
+       "Measure",
+       "A line between two points and the distance between them"
+      ],
+      [
+       "node-show-center",
+       "Show Center",
+       "A cross at the middle of the bounding box, and that point"
+      ],
+      [
+       "node-show-selection",
+       "Show Selection",
+       "Keeps only the selected part, so you see exactly what a selection picks"
+      ],
+      [
+       "node-value-as-height",
+       "Value as Height",
+       "Raises the surface along its normals by a value, to read a field as a relief"
+      ],
+      [
+       "node-show-point-order",
+       "Show Point Order",
+       "Joins the points with a line in their index order, to see how they are sorted"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

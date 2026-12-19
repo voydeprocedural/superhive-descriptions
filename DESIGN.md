@@ -66,6 +66,14 @@ in Edge; every image carries its pixel size (`design/image-sizes.json`), so the 
 Costs: search engines see only the lead paragraph, and on phones the page shrinks as a whole (text about 8-9 px)
 instead of reflowing. Use it only where the interaction is worth that. Re-run `measure.py` after content changes.
 
+## Loops
+
+Moving pictures are films, not GIFs: `w/loop.html?v=<id>/<name>` in an iframe plays `media/<id>/<name>.mp4` without
+sound, over and over, while it is on the screen. 1600 px wide for the full column (800 for half of it), 30 pictures per
+second, H.264 at CRF 21 or so, and a WebP of the same size that stands there before it plays. Words belong in a strip
+above the picture (104 px of `surface`, Bebas Neue 58 px, one violet word, a violet line that runs with the film), never
+on it. The last third of a second blends into the first picture, so nothing jumps.
+
 ## Card widgets
 
 - **Pairs well with** (`w/pair.html?p=<id>`, 960x320): rotates through the first three related products every 6.5 s,

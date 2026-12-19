@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What is inside</title>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="widget.css">
+<style>
+  /* 960 x 570 canvas: everything a product brings, each thing with its picture, its name and one line.
+     shelf.html?v=<product>/<folder> reads media/<product>/<folder>/shelf.json. Goes on by itself until
+     somebody points at it. */
+  body { padding: 1.8rem 2rem 2rem; }
+  button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+  button:focus-visible { outline: 0.25rem solid var(--brand-soft); outline-offset: 0.2rem; border-radius: 0.6rem; }
+
+  .tabs { display: flex; align-items: flex-end; gap: 2.8rem; height: 4.4rem; border-bottom: 1px solid var(--line-strong); }
+  .tabs button { position: relative; height: 100%; font-family: var(--font-display); font-size: 3.1rem; letter-spacing: 0.03em; line-height: 1; color: var(--dim); transition: color 0.2s; }
+  .tabs button b { margin-right: 0.8rem; font-weight: 400; color: var(--line-strong); transition: color 0.2s; }
+  .tabs button:hover { color: var(--text); }
+  .tabs .on { color: var(--heading); }
+  .tabs .on b { color: var(--brand-bright); }
+  .tabs .on::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 0.4rem; background: var(--brand); }
+
+  .parts { display: flex; align-items: center; gap: 0.5rem; height: 5.6rem; }
+  .parts button { padding: 0.65rem 1.1rem; font-size: 1.36rem; line-height: 1.2; white-space: nowrap; color: var(--muted); border: 1px solid transparent; border-radius: 99rem; transition: color 0.2s, background 0.2s; }
+  .parts button i { margin-left: 0.5rem; font-style: normal; color: var(--dim); }
+  .parts button:hover { color: var(--heading); }
+  .parts .on { color: var(--heading); background: var(--surface2); border-color: var(--line-strong); }
+  .parts .on i { color: var(--brand-bright); }
+
+  .main { display: grid; grid-template-columns: 40rem 1fr; gap: 2.2rem; }
+  .big { position: relative; aspect-ratio: 4 / 3; overflow: hidden; border: 1px solid var(--line-strong); border-radius: 1.2rem; background: linear-gradient(#26282e, #0f1013); box-shadow: 0 0 3.6rem rgba(155, 48, 255, 0.2); }
+  .big img { position: absolute; inset: 0; opacity: 0; transition: opacity 0.25s; }
+  .big img.on { opacity: 1; }
+  .time { position: absolute; left: 0; bottom: 0; height: 0.4rem; width: 100%; background: var(--brand); transform: scaleX(0); transform-origin: left; }
+  .time.run { transform: scaleX(1); transition: transform linear; }
+  .name { margin-top: 1.5rem; font-size: 4rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .line { margin-top: 0.7rem; height: 4.8rem; font-size: 1.64rem; line-height: 1.46; color: var(--muted); overflow: hidden; }
+
+  .grid { display: grid; gap: 0.8rem; align-content: start; }
+  .grid button { aspect-ratio: 4 / 3; border: 1px solid var(--line); border-radius: 0.8rem; background-color: #1a1b20; transition: border-color 0.15s, box-shadow 0.15s; }
+  .grid button:hover { border-color: var(--brand-soft); }
+  .grid .on { border-color: var(--brand-bright); box-shadow: 0 0 0 0.2rem var(--brand-bright), 0 0 2rem rgba(155, 48, 255, 0.5); }
+  .step { display: none; }
+
+  /* Phones: one thing at a time, large, with arrows. */
+  @media (max-width: 560px) {
+    body { padding: 2.2rem 2.6rem; }
+    .tabs { height: 8rem; gap: 5rem; }
+    .tabs button { font-size: 5.8rem; }
+    .parts, .grid { display: none; }
+    .main { position: relative; grid-template-columns: 47rem 1fr; gap: 2.8rem; margin-top: 2.6rem; }
+    .side { display: flex; flex-direction: column; min-width: 0; }
+    .big { grid-row: 1; }
+    .text { position: absolute; left: 49.8rem; right: 0; top: 0; bottom: 0; }
+    .name { margin-top: 0; font-size: 6.2rem; white-space: normal; max-height: 12rem; }
+    .line { margin-top: 1.2rem; height: 16.6rem; font-size: 3.3rem; line-height: 1.28; }
+    .step { display: flex; gap: 1.6rem; position: absolute; left: 49.8rem; bottom: -5.4rem; }
+    .step button { width: 11rem; height: 8.6rem; font-size: 5rem; line-height: 1; color: var(--brand-soft); background: var(--surface2); border: 1px solid var(--line-strong); border-radius: 1.6rem; }
+  }
+</style>
+</head>
+<body>
+<div class="tabs" id="tabs"></div>
+<div class="parts" id="parts"></div>
+<div class="main" id="main">
+  <div class="side">
+    <div class="big"><img id="one" alt=""><img id="two" alt=""><div class="time" id="time"></div></div>
+    <div class="text" aria-live="off"><div class="name display" id="name"></div><p class="line" id="line"></p></div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <div class="step"><button type="button" id="back" aria-label="Previous">&lsaquo;</button><button type="button" id="next" aria-label="Next">&rsaquo;</button></div>
+</div>
+<div class="frame"></div>
+<script>
+  const $ = id => document.getElementById(id);
+  const name = new URLSearchParams(location.search).get('v') || '';
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const EACH = 2600, REST = 12000; // how long one thing stays, how long it waits after a click (ms)
+
+  if (/^[a-z0-9-]+\/[a-z0-9-]+$/.test(name)) start(`../media/${name}/`);
+
+  async function start(folder) {
+    const { groups } = await (await fetch(folder + 'shelf.json')).json();
+    const parts = groups.flatMap((g, k) => g.sections.map(s => ({ ...s, group: k })));
+    let part = -1, item = 0, shown = $('one'), timer = 0, over = false, seen = false, until = 0;
+
+    const button = (text, act) => {
+      const made = document.createElement('button');
+      made.type = 'button';
+      made.append(...text);
+      made.addEventListener('click', act);
+      return made;
+    };
+    const tag = (kind, text) => Object.assign(document.createElement(kind), { textContent: text });
+    const mark = (box, k) => [...box.children].forEach((one, n) => one.classList.toggle('on', n === k));
+
+    groups.forEach((g, k) => $('tabs').append(button(
+      [tag('b', g.count), g.name], () => { pick(parts.findIndex(p => p.group === k), 0); rest(); })));
+
+    function open(k) {
+      const was = part < 0 ? -1 : parts[part].group, { group, items, sheet, across } = parts[part = k];
+      if (group !== was) {
+        mark($('tabs'), group);
+        $('parts').replaceChildren(...parts.map((p, n) => [p, n]).filter(([p]) => p.group === group).map(
+          ([p, n]) => Object.assign(button([p.name, tag('i', p.items.length)], () => { pick(n, 0); rest(); }), { at: n })));
+      }
+      [...$('parts').children].forEach(one => one.classList.toggle('on', one.at === k));
+      const rows = Math.ceil(items.length / across);
+      $('grid').style.gridTemplateColumns = `repeat(${across}, 1fr)`;
+      $('grid').replaceChildren(...items.map(([, title], n) => {
+        const made = button([], () => { pick(part, n); rest(); });
+        made.title = title;
+        made.setAttribute('aria-label', title);
+        made.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') pick(part, n); });
+        made.style.backgroundImage = `url("${folder}${sheet}.webp")`;
+        made.style.backgroundSize = `${across * 100}% ${rows * 100}%`;
+        made.style.backgroundPosition =
+          `${across > 1 ? n % across / (across - 1) * 100 : 0}% ${rows > 1 ? Math.floor(n / across) / (rows - 1) * 100 : 0}%`;
+        return made;
+      }));
+    }
+
+    function pick(k, n) {
+      if (k !== part) open(k);
+      item = n;
+      const [file, title, about] = parts[k].items[n];
+      const other = shown === $('one') ? $('two') : $('one');
+      other.onload = () => { other.classList.add('on'); shown.classList.remove('on'); shown = other; };
+      other.src = `${folder}${file}.webp`;
+      other.alt = `${title}: ${about}`;
+      $('name').textContent = title;
+      $('line').textContent = about;
+      mark($('grid'), n);
+      wait();
+    }
+
+    function step(by) {
+      let k = part, n = item + by;
+      if (n < 0) { k = (part + parts.length - 1) % parts.length; n = parts[k].items.length - 1; }
+      else if (n >= parts[part].items.length) { k = (part + 1) % parts.length; n = 0; }
+      pick(k, n);
+    }
+
+    // The violet line under the picture runs while it goes on by itself.
+    function wait() {
+      clearTimeout(timer);
+      $('time').classList.remove('run');
+      if (still || over || !seen || document.hidden) return;
+      const left = until - Date.now();
+      if (left > 0) { timer = setTimeout(wait, left); return; }
+      void $('time').offsetWidth;
+      $('time').style.transitionDuration = `${EACH}ms`;
+      $('time').classList.add('run');
+      timer = setTimeout(() => step(1), EACH);
+    }
+    function rest() { until = Date.now() + REST; wait(); }
+
+    $('back').addEventListener('click', () => { step(-1); rest(); });
+    $('next').addEventListener('click', () => { step(1); rest(); });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'ArrowRight') { step(1); rest(); }
+      if (e.key === 'ArrowLeft') { step(-1); rest(); }
+    });
+    document.documentElement.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') { over = true; wait(); } });
+    document.documentElement.addEventListener('pointerleave', () => { over = false; wait(); });
+    document.addEventListener('visibilitychange', wait);
+    new IntersectionObserver(([entry]) => { seen = entry.isIntersecting; wait(); }, { threshold: 0.3 }).observe($('main'));
+    pick(0, Math.min(2, parts[0].items.length - 1));
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loop</title>
+<style>
+  /* A short film without sound that repeats: loop.html?v=<product>/<name> plays media/<product>/<name>.mp4,
+     and <name>.webp stands there until it does. It runs only while it is on the screen, a click opens it
+     full screen. No fonts, no other files: a description holds many of these. */
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0b0816; }
+  video, img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; border: 0; }
+  video { cursor: zoom-in; opacity: 0; transition: opacity 0.3s; } /* (it comes in over the still) */
+  .on video { opacity: 1; }
+  video:fullscreen { cursor: zoom-out; }
+  button { position: absolute; border: 0; padding: 0; color: #fff; cursor: pointer; }
+  button:focus-visible { outline: 3px solid #dcc2ff; outline-offset: 2px; }
+  svg { display: block; width: 100%; height: 100%; }
+  .edge { position: absolute; inset: 0; border-radius: 12px; box-shadow: inset 0 0 0 1px #2b1d4a; pointer-events: none; }
+  #play {
+    left: 50%; top: 50%; width: 72px; height: 72px; margin: -36px 0 0 -36px; display: none;
+    border-radius: 50%; background: rgba(155, 48, 255, 0.92); box-shadow: 0 0 40px rgba(155, 48, 255, 0.5);
+  }
+  .off #play { display: block; }
+  #full {
+    right: 10px; bottom: 10px; width: 34px; height: 34px; border-radius: 8px;
+    background: rgba(11, 8, 22, 0.72); opacity: 0; transition: opacity 0.2s;
+  }
+  body:hover #full, #full:focus-visible { opacity: 1; }
+  @media (hover: none) { #full { opacity: 0.75; } }
+  @media (max-width: 480px) {
+    #play { width: 52px; height: 52px; margin: -26px 0 0 -26px; }
+    #full { right: 6px; bottom: 6px; width: 28px; height: 28px; }
+  }
+</style>
+</head>
+<body>
+<img id="still" alt="">
+<video id="film" muted loop playsinline preload="none" disablepictureinpicture></video>
+<div class="edge"></div>
+<button id="play" type="button" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.2 7v10l8-5z" fill="currentColor"/></svg></button>
+<button id="full" type="button" aria-label="Full screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 10V5h5M14 5h5v5M19 14v5h-5M10 19H5v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<script>
+  // Only names like product/name are read: nothing from another folder or another site.
+  const params = new URLSearchParams(location.search);
+  const name = params.get('v') || '';
+  const film = document.getElementById('film');
+  const still = document.getElementById('still');
+  const play = document.getElementById('play');
+  const full = document.getElementById('full');
+  const page = document.body;
+
+  if (/^[a-z0-9-]+\/[a-z0-9-]+$/.test(name)) {
+    still.src = `../media/${name}.webp`;
+    film.src = `../media/${name}.mp4`;
+    let asked = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let seen = false;
+
+    const run = () => {
+      if (!asked) return page.classList.add('off');
+      const going = film.play();
+      if (going) going.then(() => page.classList.remove('off'), e => {
+        if (e.name === 'NotAllowedError') page.classList.add('off');
+      });
+    };
+    film.addEventListener('playing', () => page.classList.add('on'));
+    new IntersectionObserver(([entry]) => {
+      seen = entry.isIntersecting;
+      if (seen) run(); else film.pause();
+    }, { threshold: 0.15 }).observe(film);
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) film.pause(); else if (seen) run();
+    });
+
+    const big = () => {
+      if (document.fullscreenElement) return document.exitFullscreen();
+      if (film.requestFullscreen) return film.requestFullscreen().catch(() => {});
+      if (film.webkitEnterFullscreen) film.webkitEnterFullscreen();
+    };
+    play.addEventListener('click', () => { asked = true; run(); });
+    film.addEventListener('click', big);
+    full.addEventListener('click', big);
+  }
+</script>
+</body>
+</html>

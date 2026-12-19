@@ -6,10 +6,11 @@ Text is English. In any text field, `**bold**`, `` `code` `` and `[label](https:
 
 ```yaml
 headline: One sentence, the main benefit.            # required, white, under the tagline
+long_name: true                                      # optional, a name of one word that phones would cut (10+ letters)
 intro:                                               # required, 1-3 paragraphs
   - "**Product** does X for Y."
 chips: [Short fact, Short fact]                      # optional, 3-5 pills under the intro
-hero: {src: https://..., alt: What the image shows}  # optional, GIF or image under the hero
+hero: {src: https://..., alt: What the image shows}  # optional, GIF, image or loop under the hero
 video: T4sI0QxJfns                                   # optional, YouTube id, shown under the hero image
 stats:                                               # optional, 2-4 big numbers
   - 8: modifier controls
@@ -32,7 +33,7 @@ sections:                                            # numbered 01, 02 ... in th
     kicker: How it works
     title: ...
     text: [Paragraph, Paragraph]
-    media: {src: https://..., alt: ...}              # or {youtube: <id>, alt: ...}
+    media: {src: https://..., alt: ...}              # or {youtube: <id>, alt: ...}, or {loop: <id>/<name>, alt: ...}
   - type: gallery                                    # 2-column grid of images or videos
     kicker: ...
     title: ...
@@ -78,6 +79,11 @@ sections:                                            # numbered 01, 02 ... in th
 
 Every section except `pair`/`more` accepts optional `text` (paragraphs) and `media`. Without `- type: pair` the
 "Pairs well with" card goes after the second section; without `- type: more` the studio card goes at the end.
+
+`{loop: <id>/<name>, alt: ...}` works wherever an image does: a short film without sound that repeats
+(`site/media/<id>/<name>.mp4`, H.264, twice the size it has on the page) and the picture that stands there before it
+plays (`<name>.webp`, the same size). It plays only while it is on the screen and opens full screen on a click. Use it
+instead of a GIF or an animated WebP: many times the pictures per second, sharp text, a fraction of the size.
 
 Rules:
 

@@ -1,138 +1,131 @@
-# Long description of NodesBetter 1.0.0 (2026-12-18). Pictures are animated WebP loops and stills in
-# site/media/nodesbetter/, all taken from the real Blender interface (better-nodes/scripts/capture.py and
-# marketing/tools/loops.py; garden.webp is a Cycles render of ready trees); they show once this repo is
-# pushed to GitHub Pages.
+# Long description of NodesBetter 1.0.0 (2026-12-19). The loops are films in site/media/nodesbetter/, filmed in
+# Blender's own window for this page (better-nodes/marketing/tools/film/: shots_page.py, loops.py); line and garden
+# are Cycles renders of ready trees. The shelf's pictures come from better-nodes/marketing/tools/shelf.py. They show
+# once this repo is pushed to GitHub Pages.
 
-headline: Build, fix and improve Geometry Nodes. Whole trees in two clicks, the next step as a picture, a live view of every node.
+headline: See what every node does. Fix what breaks. Build the rest from pictures.
+long_name: true
 intro:
-  - "**NodesBetter** works on your node trees with you. Nothing there yet? Pick one of **70 Ready Trees** from its picture, and your line is a fence, a railway or a string of lights, your mesh is covered in grass or snow. Every setting that matters is on the modifier."
-  - "Not sure how to go on? **What Next?** tries its 103 ideas on your own nodes and shows you a picture of each one that fits; a click adds the nodes, connected and laid out. **Improve** finds what is broken, slow or loose in a tree and puts it right, and **Tidy Up** lays it out again."
-  - "While you work, a live picture above every node shows what it makes, with its counts, and every value in colour on the geometry it is used on. When geometry gets lost, the node where it happened glows red and says why, and its **Fix** button makes the change in one click."
-  - "New to Geometry Nodes? Seven short lessons inside the node editor take you from zero. And **Add > NodesBetter** brings 125 node groups written from scratch: masks, selections, deformers, arrays, curves, mesh tools and debug views."
-chips: [70 ready trees, 103 ideas on your own nodes, One-click fixes, A picture above every node, 7 lessons from zero]
-hero: {src: https://voydeprocedural.github.io/superhive-descriptions/media/nodesbetter/ready-trees.webp, alt: "A plain line in Blender, the Ready Trees window showing it as a tube, a rope, a fence, a vine, string lights and more, a click on Fence, and the fence's height, posts and rails changed on the modifier"}
+  - "Geometry Nodes can make almost anything, if you can follow what forty nodes are doing to each other. **NodesBetter** puts a live picture above every node, so you see each step of your tree instead of guessing it."
+  - "When a tree breaks, the node that did it glows red and says why. When it is slow or messy, **Improve** and **Tidy Up** put it right. And when you don't know what comes next, you pick it from pictures of your own geometry."
+chips: [Live pictures, One-click fixes, 70 ready trees, 125 nodes, 7 lessons, 10 languages]
+hero: {loop: nodesbetter/hero, alt: "An island in Blender's 3D view with its five nodes below. A click on the header turns the cards on: a falloff and a mountain mask in colour, the land as a mesh, 804 points, 804 trees. Then the falloff's Radius is dragged, and the island, every card and every count follow"}
 
 stats:
   - 70: ready trees
   - 103: ideas for the next step
-  - 125: ready node groups
+  - 125: nodes of its own
   - 7: lessons from zero
 
 sections:
   - type: features
-    kicker: Key features
-    title: From an empty tree to a finished one
+    kicker: At a glance
+    title: What it does for you
     items:
-      - Ready Trees: "70 whole node trees as pictures, worked out on the object you selected or added as a new one: fences, roads, ropes, vines, grass, snow, stairs, a dome. Their settings and materials are on the modifier."
-      - What Next?: "Pictures of what your geometry can become, each made by trying the idea on your own nodes. A click adds the nodes: connected, fitted to the size of your geometry, in a named frame."
-      - Improve: "Finds wrong kinds of geometry, instances made real for nothing, the same work done twice, flat-shaded round shapes, loose nodes. Every find has its own button; Improve All makes the safe ones at once."
-      - Tidy Up: "One click lays the nodes out from left to right: the geometry in one line, its values below, frames kept together, nothing on top of anything."
-      - A card above every node: "Meshes, points, instances, curves, volumes and grease pencil as a small picture, with vertex, face, point and instance counts."
-      - Values in colour: "Noise, maths, comparisons and every other value node show their result coloured on the geometry that uses it, with the smallest and largest value; selections show what is picked."
-      - Find it, fix it: "When the result is empty, only the node where the geometry was lost glows red; its card says why and what to change, and its Fix button makes that change in one click."
-      - Nine versions at once: "Right-click a node, pick a value, and see the whole result with nine different values side by side; click the one you like."
-      - 125 ready nodes: "Falloffs and masks, selections, fields, deformers, mesh tools, arrays, curves and debug views, each a normal node group with its own card. Pick them from pictures of what they do, or type to search."
-      - Lessons from zero: "Seven step-by-step lessons in the node editor. Every step checks itself as you go, and Show Me does it for you."
+      - See: "A live picture above every node, with its counts and its values in colour."
+      - Fix: "The node that lost your geometry glows red, says why, and often has a button that repairs it."
+      - Improve: "What makes a tree slow, wrong or messy, in one list, and one click to put it right."
+      - Compare: "Your result with nine different values side by side. Click the one you like."
+      - Build: "70 ready trees, 103 next steps and 125 nodes, all picked from pictures."
+      - Learn: "Seven lessons inside the node editor that check every step for you."
+
+  - type: gallery
+    kicker: See
+    title: A picture above every node
+    text:
+      - "No viewer node to move around. Every card shows what its own node makes: the mesh, the points, the copies, with their counts. Change a value, and every card after it follows."
+      - "The cards are made from a hidden copy of your tree, so nothing is added to your file. In a crowded tree they shrink to one readable value; point at one and its picture opens."
+    items:
+      - {loop: nodesbetter/slope, alt: "A Slope Mask on an island: dragging its angle turns more and more of the card yellow, and the firs climb up the mountain with it", caption: "**Values in colour.** A mask, a noise, a comparison: see where it is 0 and where it is 1, on your own geometry."}
+      - {loop: nodesbetter/rings, alt: "Blocks rising and falling in rings in the 3D view, and the card of one maths node showing the same rings in colour as they run outward", caption: "**Cards that move.** Play the timeline and the cards play with it. Stop, and they go on by themselves."}
 
   - type: feature
-    kicker: Ready Trees
-    title: 19 ready trees, one garden
+    kicker: Fix
+    title: When it breaks, it says why
     text:
-      - "Drawn by hand: a hill and a few curves. Everything else in this garden is a ready tree: a click in **Add > Ready Trees**, then its settings on the modifier."
-      - "Nothing selected? Each tree comes with something of its own to stand on. Inside, it is an ordinary node tree in named frames, open for you to read and change."
-    media: {src: https://voydeprocedural.github.io/superhive-descriptions/media/nodesbetter/garden.webp, alt: "A bare hill with a few orange lines filling up one ready tree at a time, each with its name: grass, rock, moss, flowers, steps, tiles, a plank floor, a geodesic dome, a brick wall, a fence, vines, string lights, bunting, a woven basket, until it is a garden at dusk"}
+      - "An empty result usually means that one node somewhere threw everything away. NodesBetter walks back to that node and makes it glow. Its card shows what came in, crossed out, and says what went wrong and what to do."
+      - "Where the fix is one clear change, the card has a button for it: add the missing node, move a link, set the right domain, invert a selection. **Ctrl+Z** takes it back."
+    media: {loop: nodesbetter/fix, alt: "A heart-shaped flower bed that stays empty. The Distribute Points on Faces node glows red, its card shows the heart crossed out and says it needs a mesh and got a curve. A click on Add Fill Curve adds the node, tulips come up, and the Density is dragged until the heart is full"}
 
   - type: feature
-    kicker: Your own objects
-    title: One line, 23 things
+    kicker: Improve
+    title: The same result, faster
     text:
-      - "Select an object and the window shows what each tree makes of that very object. A plain curve has 23 to choose from: this is one and the same line every time. Move its points afterwards, and the fence, the road or the chain goes along."
-      - "Select two objects, and the trees that scatter or line things up copy the second one."
-    media: {src: https://voydeprocedural.github.io/superhive-descriptions/media/nodesbetter/one-line.webp, alt: "One winding line turning into a fence, a copper tube, a vine, a railway, a chain, string lights, a road, a rope, a tentacle and more, 23 things in all, each with its name"}
+      - "**Improve** reads the whole tree and lists what would make it work, run faster, look better or read more easily, each with a button of its own. **Improve All** makes the safe changes in one go."
+      - "Whatever should leave your result as it is gets tried on a hidden copy first and compared: if anything differs, it is left out. The tree in this film goes from 7.1 to 1.6 ms in one click."
+      - "**Tidy Up** then lays the nodes out from left to right, with room for their pictures. Links and values stay as they are."
+    media: {loop: nodesbetter/improve, alt: "A tangled node tree. Improve lists what is slow, what looks wrong and what is loose; one click on Improve All makes four changes and the tree goes from 7.1 to 1.6 milliseconds; then Tidy Up lays the nodes out in rows and their cards open"}
+
+  - type: feature
+    kicker: Compare
+    title: Nine versions at once
+    text:
+      - "How many petals, how much noise, how steep? Right-click the node, pick the value, and see your whole result nine times, each with another number. Click the one you like."
+    media: {loop: nodesbetter/nine, alt: "A flower's node tree. Nine pictures of the flower open over it, from 3 petals to 52, the pointer tries some and clicks the last one, and the full flower turns in the 3D view"}
 
   - type: feature
     kicker: What Next?
-    title: See where your tree can go
+    title: Never stare at an empty tree
     text:
-      - "Press **What Next?** in the node editor's header and the window fills with pictures of your own geometry, one step further. Hills can get grass, snow, stones or copies of the object you selected; a line can become a tube, a rope or a road. Ideas that don't fit, or that would change nothing, are not shown."
-      - "Click one and its nodes are in your tree. **Shift + click** adds them and shows the next ideas at once, so a meadow full of flowers is four clicks from an empty tree."
-    media: {src: https://voydeprocedural.github.io/superhive-descriptions/media/nodesbetter/what-next.webp, alt: "An empty node tree becoming a meadow: Hills picked from the What Next? window, then Grass on Top, then Scatter Copies, which spreads pink flowers over the grass"}
+      - "Press **What Next?** and the window fills with pictures of your own geometry, one step further. It tries its 103 ideas on your nodes and shows the ones that fit."
+      - "Click one and its nodes are in your tree: ordinary nodes, connected, laid out and ready to change. **Shift+click** adds them and shows the next ideas at once."
+    media: {loop: nodesbetter/next, alt: "An empty node tree becomes a flower meadow in three steps: Hills, then Grass on Top, then Scatter Copies, each picked from a row of pictures"}
 
   - type: feature
-    kicker: Improve and Tidy Up
-    title: Faster, cleaner, in two clicks
+    kicker: Ready Trees
+    title: Draw a line. Get a fence.
     text:
-      - "**Improve** reads the whole tree and lists what would make it work, run faster, look better or be easier to read, each with a button of its own. Every change that must not show is first made in a hidden copy of your tree and the result compared, on several frames when something moves; if anything came out different, it is left out."
-      - "**Tidy Up** then lays the nodes out from left to right, with room above each for its picture. Links and values stay as they are, and **Ctrl+Z** takes any of it back."
-    media: {src: https://voydeprocedural.github.io/superhive-descriptions/media/nodesbetter/improve.webp, alt: "A messy node tree; the Improve list with its findings, one click on Improve All, the tree's time going down, and Tidy Up laying the nodes out in a row"}
+      - "**Add > Ready Trees** shows 70 finished trees as pictures, worked out on the object you selected. Click one, and the settings that matter are on the modifier."
+      - "Move the line and the fence goes along. Open the tree and it is yours to read and change, in named frames."
+    media: {loop: nodesbetter/ready, alt: "A curve in the 3D view and the window of ready trees. A click on Fence builds it along the curve, its height, spacing and rails are dragged on the modifier, then the curve's points move and the fence follows"}
 
   - type: feature
-    kicker: When it breaks
-    title: Find it, fix it in one click
+    kicker: Along a curve
+    title: One line, 23 things
     text:
-      - "An empty result usually means one node somewhere threw everything away. NodesBetter walks back from the empty cards to that node, makes it glow, and shows on its card what came in, crossed out, with one sentence of why and what to do. The cards after it simply say which node emptied them."
-      - "Where the fix is one clear change, the card has a button for it: add the missing Fill Curve, cut or move a link, set the right domain, invert a selection, start from a Grid. One click makes it, Ctrl+Z takes it back. The red button in the editor's header jumps to the culprit, then to the next one."
-    media: {src: https://voydeprocedural.github.io/superhive-descriptions/media/nodesbetter/fix.webp, alt: "A circle meant to be covered in cones: the Scatter node's red card says it needs a mesh, the pointer clicks Add Fill Curve, and the points and cones appear"}
+      - "The same line every time, and nothing modelled by hand: fences, ropes, vines, roads, railways, chains, string lights, pipes, a rope bridge and more."
+    media: {loop: nodesbetter/line, alt: "One winding line turning into a fence, a copper tube, a vine, a railway, a chain, string lights, a road, a rope, a tentacle and more, 23 things in all, each with its name"}
 
   - type: feature
-    kicker: Live cards
-    title: A picture above every node
+    kicker: All together
+    title: 19 ready trees, one garden
     text:
-      - "No viewer node to move around, no guessing what a node in the middle of the tree is doing: every card shows its node's own result and follows every change you make. In crowded trees the cards shrink to one readable value; point at one and its full picture opens."
-      - "The cards are made from a hidden copy of your tree. Nothing of them is stored in your file."
-    media: {src: https://voydeprocedural.github.io/superhive-descriptions/media/nodesbetter/every-node.webp, alt: "A Geometry Nodes tree in Blender with a picture card above every node, the view moving in from the whole tree to the masks"}
+      - "Drawn by hand: a hill and a few curves. Everything that grows, hangs or stands on it is a ready tree with its settings changed."
+    media: {loop: nodesbetter/garden, alt: "A bare hill filling up one ready tree at a time, each with its name: grass, rock, moss, flowers, steps, tiles, a plank floor, a geodesic dome, a brick wall, a fence, vines, string lights, bunting, a woven basket, until it is a garden at dusk"}
 
   - type: feature
-    kicker: Over time
-    title: Cards that move
+    kicker: Learn
+    title: Learn it where you use it
     text:
-      - "NodesBetter finds the nodes whose result changes over time by itself: after Scene Time, keyframed or driven values, moving objects, image sequences and simulation zones. While you rest, it makes a few frames of each, spread over your scene's frame range, and the card plays them over and over, so you see the motion without pressing play."
-      - "Play or scrub the timeline and the cards follow it at once. A card whose frames all look the same stays still."
-    media: {src: https://voydeprocedural.github.io/superhive-descriptions/media/nodesbetter/cards-move.webp, alt: "Cards above a landscape tree playing their frames: drifting hills, changing point counts, a frame number in each card's corner"}
-
-  - type: feature
-    kicker: New to Geometry Nodes?
-    title: Learn it inside the node editor
-    text:
-      - "Click **Lessons** in the node editor's header. A box at the bottom of the editor says what to do, the nodes it means light up, an arrow shows the link to make, and the step ticks itself off once your tree does it. Stuck? **Show Me** does the step for you, **Back** and **Skip** move between steps."
-      - "From your first node to fields, instances, curves and motion: seven lessons, 52 steps. Every lesson runs in a scene of its own, so your own scenes stay as they are, and they speak all ten languages."
-    media: {src: https://voydeprocedural.github.io/superhive-descriptions/media/nodesbetter/lessons.webp, alt: "Lesson 1 in Blender: the lesson box at the bottom of the node editor, the nodes it means glowing, a node added onto the link and the cube in the 3D view growing taller"}
-
-  - type: specs
-    kicker: Add > Ready Trees
-    title: The 70 ready trees
-    items:
-      - Along a Curve (25): "Tube, rope, fence, vine, steps, chain, beads, twisted ribbon, string lights, spring, railway, cable bundle, roots and tendrils, tentacle, road, pipeline, rope bridge, twisted bar, dashes, bunting, barbed wire, lines side by side, wavy line, solid from an outline, grows along the curve."
-      - On a Surface (16): "Scatter copies, grass, snow, moss, blocks, spikes, veins, panels, wireframe, voxels, eroded shell, glowing edges, blown away, wrapped in string, balls and sticks, honeycomb cage."
-      - Objects (15): "Spiral staircase, brick wall, plank floor, hexagon tiles, bookshelf, truss beam, geodesic dome, woven basket, gear, rock, flower, living grid, gyroscope, golden spiral, flow lines."
-      - Shape (10): "Rough it up, terraces, twist, bend, taper, round it off, melted into one, melting, waves, pulled apart."
-      - Copies (4): "In a circle, in a row, in a grid, up a spiral."
+      - "Seven lessons, 52 steps, inside the node editor. Each step says what to do, lights up the nodes it means and ticks itself off once your tree does it. Stuck? **Show Me** does the step for you."
+      - "They start with a plain cube and end with motion. Each runs in a scene of its own, so your work stays as it is."
+    media: {loop: nodesbetter/lesson, alt: "Lesson 4 in Blender: a box in the node editor says what to do, the nodes it means glow, Show Me does each step, and a plain ball grows points, then cones, then spikes of every size"}
 
   - type: gallery
-    kicker: The library
-    title: 125 nodes, each with its picture
+    kicker: 125 nodes
+    title: One node instead of ten
     text:
-      - "Every group is written from scratch, tested by what it does, and explained in ten languages. They are ordinary node groups, so files render anywhere without the add-on."
+      - "Masks, selections, deformers, arrays, curves and mesh tools: each is one node, with a picture of its own, that does the work of ten on average. Find them under **Add > NodesBetter**."
+      - "All of them are ordinary node groups, so your files open and render without the add-on."
     items:
-      - {src: https://voydeprocedural.github.io/superhive-descriptions/media/nodesbetter/library.webp, alt: "Add > NodesBetter opens the library as pictures: masks, selections, fields, deformers, arrays, curves and mesh tools one after another, then a click on Terraces puts that node on the tree", caption: "Pick a node by its picture, put it on your tree"}
-      - {src: https://voydeprocedural.github.io/superhive-descriptions/media/nodesbetter/nine-versions.webp, alt: "Nine versions of a landscape side by side, one value tried nine ways, the mouse picking one", caption: Nine versions of a value}
-      - {src: https://voydeprocedural.github.io/superhive-descriptions/media/nodesbetter/deform-chain.webp, alt: "Taper, Twist, Bend, Radial Array and Random Transform in a row, each card showing a tube becoming a crown of horns", caption: "Bend, twist, taper, arrays: one node each"}
-      - {src: https://voydeprocedural.github.io/superhive-descriptions/media/nodesbetter/curves.webp, alt: "A straight path made wavy, then turned into a rope, a coiled tube and road dashes, each node with its picture", caption: "Ropes, coils, tubes and dashes"}
-      - {src: https://voydeprocedural.github.io/superhive-descriptions/media/nodesbetter/field-masks.webp, alt: "Edge Wear Mask lighting up the edges of a block and a Cells Mask of random cells, stored on the block", caption: "Edge wear and cell masks, coloured on the shape"}
-      - {src: https://voydeprocedural.github.io/superhive-descriptions/media/nodesbetter/mesh-tools.webp, alt: "A ball made into a wireframe, then voxelized and exploded into pieces, each node with its picture", caption: "Wireframe, voxelize, explode: mesh tools"}
+      - {loop: nodesbetter/masks, alt: "Sphere Falloff, Rings Mask, Noise Mask and Object Falloff, each with its card in colour and a field of blocks that rises where the mask is bright", caption: "**Falloffs and Masks.** Say where something happens: near an object, on slopes, in rings, in patches."}
+      - {loop: nodesbetter/selection, alt: "Select by Direction, Every Nth, Random and by Height: the picked faces of a ball in orange on the card, pushed out in the 3D view", caption: "**Selection.** By direction, height, size, chance, or by another object."}
+      - {loop: nodesbetter/fields, alt: "Random per Piece, Edge Wear Mask and Facing Mask on a stone well: stones of many shades, worn edges, then moss on one side", caption: "**Fields.** A shade for every stone, wear on the edges, moss on one side."}
+      - {loop: nodesbetter/deform, alt: "A tower twisted, tapered, bent and stretched, one node each", caption: "**Deform.** Twist, taper, bend, melt, or push with an object."}
+      - {loop: nodesbetter/meshtools, alt: "Voxelize, Wireframe, Random Extrude and Explode Pieces on a monkey's head", caption: "**Mesh Tools.** Voxels, wireframes, panels, pieces that fly apart."}
+      - {loop: nodesbetter/arrays, alt: "Pins laid out in a circle, a sunflower disc, a sphere and a spiral as their count is dragged", caption: "**Arrays.** Circles, sunflowers, spheres, spirals, or along your own curve."}
+      - {loop: nodesbetter/curves, alt: "One knot as a steel tube, a rope, a copper coil and a line that draws itself", caption: "**Curves.** Tubes, ropes, coils, hanging cables, lines that draw themselves."}
+      - {loop: nodesbetter/debug, alt: "Normals, arrows and points drawn on a wavy surface as their size is dragged", caption: "**Debug.** Normals, directions, points and sizes, drawn in the 3D view."}
 
-  - type: specs
-    kicker: Add > NodesBetter
-    title: What is in the library
-    items:
-      - Falloffs and Masks (18): "Sphere, box, cylinder, linear, object, surface and curve falloffs; noise, wave, height, slope, checker, rings and image masks; combine, contrast, smooth and steps."
-      - Selection (17): "By direction, height, face size, island size, every Nth, random, border, box, sphere, near or facing an object, inside an object, by value, top part, sharp edges; grow and shrink."
-      - Fields (15): "Normalize values, random value or direction per piece, cells, edge wear, cavity, facing (snow on top), sharp edges, downhill direction, direction to an object, gradients, vector noise, near another geometry, spiral."
-      - Deform (17): "Bend, twist, taper, stretch, slant, inflate, wave, ripple, spherify, noise, bulge, object push, drop to ground, smooth, mirror, image displace, melt."
-      - Mesh Tools (15): "Wireframe, thicken, inset faces, random extrude, voxelize, explode and scale pieces, boundary curve, random holes, random colour per piece, terraces, shrinkwrap, fit to size, flatten, remove small pieces."
-      - Arrays (16): "Linear, grid, radial, spiral, along a curve, sphere, sunflower, hex grid, rings, on faces or edges, between two objects; random transform, pick from a collection, scale by mask, look at an object."
-      - Curves (17): "Tube, ribbon, hanging cable (also between two objects), coil, rope, wave and noise along a curve, smooth, taper radius, dashed line, offset, connect nearest, drape on a surface, solid from an outline, grow, along-curve mask."
-      - Debug (10): "Normals, arrows for any direction, curve direction, points as balls, bounds, measure, centre, the selected part alone, a value as height, point order."
+  - type: embed
+    kicker: Everything inside
+    title: Look around
+    text:
+      - "Grass, snow, moss, rocks, stairs, a brick wall, a dome, terraces, voxels: every ready tree and every node is in here, with its picture and what it does. Point at one, or tap it."
+    src: w/shelf.html?v=nodesbetter/shelf
+    alt: "All 70 ready trees and 125 nodes of NodesBetter as pictures, each with its name and what it does"
+    width: 960
+    height: 570
 
   - type: pair
 
@@ -146,10 +139,10 @@ sections:
     title: Up and running in a minute
     items:
       - "Edit > Preferences > Get Extensions > Install from Disk, and pick the downloaded zip."
-      - "3D View > Add > Ready Trees: click a picture and you have the object with its tree and settings. Select an object first to see what each tree makes of it."
-      - "Open a Geometry Nodes tree in the Geometry Node Editor: the cards appear above the nodes. What Next?, Improve and Tidy Up are in the editor's header."
-      - "New to Geometry Nodes? Click Lessons in the same header and start with lesson 1."
-      - "Add > NodesBetter in the node editor holds the 125 ready nodes; right-click a node for 9 Variants."
+      - "Open a Geometry Nodes tree: the cards appear above the nodes. **What Next?**, **Improve** and **Tidy Up** are in the editor's header."
+      - "In the 3D View, Add > Ready Trees. Select an object first to see what each tree makes of it."
+      - "In the node editor, Add > NodesBetter holds the 125 nodes; right-click a node for **9 Variants**."
+      - "New to Geometry Nodes? Click **Lessons** in the same header and start with lesson 1."
       - "The sidebar (N) > NodesBetter tab: card width, animated cards, node info, language, refresh."
 
   - type: faq
@@ -158,7 +151,7 @@ sections:
     items:
       - "Does it change my node tree or my file?": "Not on its own. Cards are made from a hidden copy of your tree and object, and nothing of them is saved into your .blend. Your tree changes only when you press a button that says so (Fix, Improve, Tidy Up), pick a variant, or add a ready tree, an idea or a library node, and Ctrl+Z takes that back. What you add are ordinary nodes, node groups and materials in your file, like any you make yourself."
       - "I have never used Geometry Nodes. Is it for me?": "Yes. Add > Ready Trees gives you a finished tree with its settings on the modifier, no node editor needed. The seven lessons start with a plain cube and its first node tree; every step says what to do, checks it as you go, and Show Me does it for you."
-      - "Can Improve break my tree?": "It tries every change that must not show on a hidden copy first and compares the result, on several frames when something moves; a change that makes any difference is left out. Keyframed settings, and geometry that another modifier, object or tree works on, are not touched. What does change the look says so on its own line, and Ctrl+Z takes it all back."
+      - "Can Improve break my tree?": "Every change that should leave the result as it is gets tried on a hidden copy first and compared, on several frames when something moves; if anything differs, it is left out. Keyframed settings, and geometry that another modifier, object or tree works on, are not touched. Changes that do alter the look, such as smooth shading, say so on their own line, and Ctrl+Z takes any of it back."
       - "Will my files work without the add-on, on another computer or a render farm?": "Yes. Without NodesBetter the cards and buttons are simply not there; ready trees, ideas and library groups are standard Geometry Nodes."
       - "Is it fast on big trees?": "Cards are made in passes, the nodes in view first: all of them at once up to about 150 nodes, then fewer per pass as trees grow (30 at 500 nodes). If a pass still takes over a second twice in a row, only the selected nodes update until you ask for all. Simulations stop before using more than 1.5 GB of memory and ask first."
       - "Which Blender versions?": "Tested on Blender 5.0, 5.1, 5.2 and 5.3. Older versions are not supported."
