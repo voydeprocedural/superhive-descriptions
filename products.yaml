@@ -47,6 +47,18 @@ categories:
 #   pairs         hand-picked products to recommend first (the "Pairs well with" card rotates through the first three)
 #   flag          optional ribbon on the card cover, e.g. NEW or BESTSELLER
 products:
+  - id: prism-forge
+    name: PrismForge
+    tagline: Glass, Drinks, Logos & Caustics for EEVEE and Cycles
+    superhive: prismforge
+    category: light
+    kind: Add-on
+    blender: "5.0+"
+    summary: Real glass in EEVEE and Cycles. 107 materials, 21 drinks to pour, your logo on the glass, fingerprints and dust, four photo studios, and caustics traced through the glass and the drink in it.
+    badges: [Caustics in EEVEE, 21 drinks to pour, 107 materials]
+    pairs: [gobolab, aera, atmoslab]
+    flag: NEW
+    status: draft
   - id: nodesbetter
     name: NodesBetter
     tagline: Build, Fix & Improve Geometry Nodes, with Live Previews

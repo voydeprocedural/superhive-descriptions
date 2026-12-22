@@ -1,0 +1,158 @@
+# Long description of PrismForge 0.1.0 (draft, rewritten 2026-12-22 after Toprak asked for a page "çok etkileyici
+# canlı": a moving film first, pictures before words). The loops are films in site/media/prism-forge/, made by
+# prism-forge/tools/film/page_loops.py: the opening film from the add-on's own renders (pf_shots), the ones with a
+# sidebar filmed in Blender's own window, the caustics off/on pair rendered from the same scene. Their words are in
+# the colours of a prism (this page's own touch on the shop's strip). The shelf's pictures are the thumbnails of the
+# add-on (prism-forge/tools/shelf.py). They show once this repo is pushed to GitHub Pages.
+
+headline: Real glass in Blender. Fill it, print on it, light it, and watch its caustics fall.
+intro:
+  - "Glass is where renders fall apart: flat in EEVEE, empty inside, and no light on the table. **PrismForge** gives you the glass, what is in it, what is printed on it and the light that falls through it, from one tab in the sidebar, in EEVEE and in Cycles."
+chips: [EEVEE + Cycles, Caustics in both, 107 materials, 21 drinks, Blender 5.0 to 5.3]
+hero: {loop: prism-forge/reel, alt: "The add-on's materials one after the other: coloured glass throwing coloured light on a table, gems with their fire, a row of drinks, logos on glasses, hologram foils, titanium and bismuth, soap bubbles, opals, candy paint and glitter, a perfume bottle in the sun and a whisky with its caustics"}
+
+stats:
+  - 107: materials
+  - 21: drinks to pour
+  - 24: ready shapes
+  - 4: photo studios
+
+sections:
+  - type: feature
+    kicker: Four clicks
+    title: From an empty glass to the finished shot
+    text:
+      - "Click a material. Press **Pour**. Add your logo. Press **Add Caustics**. That is a drink on a sunlit table, and every step of it stays a slider."
+      - "In EEVEE, PrismForge follows the view through the walls, the thick base and the facets of your glass, so the picture you work in is close to the one you render."
+    media: {loop: prism-forge/hero, alt: "An empty tumbler on a stone table in Blender's 3D view. A click on Pour fills it with whisky, a logo lands on it and is moved with the mouse, Add Caustics throws amber light across the table, and with Aim Light it follows the mouse"}
+
+  - type: feature
+    kicker: Caustics
+    title: Light that falls through the glass
+    text:
+      - "**Add Caustics** sends a fine sheet of light from your sun or lamp into the glass and follows it through every surface, the drink and the bounces inside. Where the glass squeezes the sheet, bright lines appear; where it spreads it, the light fades."
+      - "Whisky throws amber light, blue glass blue light, a diamond throws fire. It is checked against Cycles' own path-traced caustics, without their noise, and it looks the same in both engines."
+    media: {loop: prism-forge/onoff, alt: "A blue carafe, a ribbed amber tumbler, a wine glass, a green tumbler and an amber bottle on a table in evening sun. A line slides over the picture between caustics off and caustics on: with them, blue, amber and green light lies in the shadows of the glasses"}
+
+  - type: feature
+    kicker: Drinks
+    title: Pick a drink, press Pour
+    text:
+      - "PrismForge finds the hollow of your glass, fills it to the level that drink is usually served at and tells you how many millilitres that is. The drink touches the glass, so it is magnified by it the way a real one is."
+      - "Drag **Fill** from the floor to the brim. Give a beer its head, a champagne its bubbles. Tilt the glass and the level stays flat. A thin layer stays pale, a full glass gets deep."
+    media: {loop: prism-forge/pour, alt: "A highball in the 3D view: cola is poured, the Fill slider is dragged up and down, then the drink is changed to orange juice, lager with a head of foam, tea and whisky"}
+
+  - type: feature
+    kicker: Logos and labels
+    title: Your brand on the glass
+    text:
+      - "Drop in a picture or an SVG, or type a word. It lies on the glass, follows its curve and moves with it, and the glass material stays as it is."
+      - "**Move on Glass** slides it with the mouse. Seven styles are one click apart: printed, one-colour ink, etched, paper label, gold, silver and hologram foil. The logo's shadow lies in the caustics, too."
+    media: {loop: prism-forge/logo, alt: "A logo on a pint glass of stout is moved around its curve with the mouse, then changes from print to etching, paper, gold, silver and hologram foil, one click each"}
+
+  - type: feature
+    kicker: Aim Light
+    title: Point, and the light falls there
+    text:
+      - "**Aim Light** puts the light where you point: move the mouse over the table, and the light swings around the glass until it falls there."
+      - "Turn the glass or move the lamp, and the pattern follows, in animations too."
+    media: {loop: prism-forge/caustics, alt: "Beer, tea and a blue perfume on a table. With Aim Light their coloured light swings to where the mouse points, to one side and to the other; then the tea is moved and its light goes with it"}
+
+  - type: feature
+    kicker: EEVEE and Cycles
+    title: One scene, two engines
+    text:
+      - "Every material carries a version for each engine. In Cycles it uses Blender's own path tracing. For EEVEE, PrismForge measures your glass and follows the view through both sides of the wall, through rims, stems and bases, and from facet to facet in stones."
+      - "So clear glass is clear, a diamond sparkles, and the light on the table is the very same object in both. EEVEE takes short cuts in the finest details; the manual lists them."
+    media: {loop: prism-forge/engines, alt: "A blue perfume bottle, a whisky and a glass of red wine on a stone table in evening sun; a line wipes over the picture between EEVEE and Cycles, and the two are nearly the same"}
+
+  - type: feature
+    kicker: Fingerprints, dust and scratches
+    title: The marks that make it real
+    text:
+      - "Perfect glass looks like a render. **Handled**, **Dusty**, **Well Used** and **Old Find** put the traces of a hand, dust, lint and fine scratches on it, each with sliders of its own. **Wipe Clean** takes them off."
+    media: {loop: prism-forge/marks, alt: "Close up on a glass in the dark field: fingerprints with their ridges, then dust and lint, then fine scratches, then all of it on an old find"}
+
+  - type: feature
+    kicker: Glass Studio
+    title: Four studios, one click each
+    text:
+      - "Glass shows what is around it. On an empty grey world even perfect glass looks like plastic, so **Glass Studio** builds the set photographers use around your selection, sized to it, with a camera."
+      - "**Dark Outlines** gives you the crisp dark edges of catalogue pictures as a slider, in any scene."
+    media: {loop: prism-forge/studio, alt: "One glass in four studios, one click each: crisp dark outlines on white, glowing edges on black, a sunlit table with caustics, and a striped backdrop"}
+
+  - type: gallery
+    kicker: 107 materials
+    title: More than clear glass
+    text:
+      - "Every material here comes from the browser, with its own sliders. Nothing is painted over afterwards."
+    items:
+      - {loop: prism-forge/gems, alt: "A brilliant-cut diamond among coloured stones of every cut, turning on a pale table in evening sun; their coloured light lies around them", caption: "**Gems.** Diamond, ruby, sapphire, emerald and eight more, with their fire on the table."}
+      - {loop: prism-forge/frosted, alt: "Panes of reeded, fluted, hammered and dotted glass before a row of drinks; each breaks the drinks up in its own way", caption: "**Ribbed and frosted.** Every rib shows what stands behind it."}
+      - {loop: prism-forge/holographic, alt: "A row of hologram foils tips one after the other, and rainbows run through gold and silver foil, prisms, shards and tiles", caption: "**Hologram foil.** Every lamp in your scene becomes a rainbow."}
+      - {loop: prism-forge/iridescent, alt: "A titanium cuff and rings in gold, purple, blue and teal, a heat-tinted pipe, a stepped bismuth crystal and pearls in their shell; the colours slide as the camera goes by", caption: "**Titanium, bismuth, pearl.** The true colours of oxide, set by its thickness."}
+      - {loop: prism-forge/stones, alt: "Black and white opals, moonstone, labradorite, jade and turquoise cut as cabochons rock on slate, and patches of colour flash up in the opals", caption: "**Stones.** Opals that flash as they turn, moonstone, jade."}
+      - {loop: prism-forge/paint, alt: "Speed shapes in graphite, candy blue, candy red, chameleon and pearl white paint before glitter baubles; a lamp goes past and the flakes flash", caption: "**Paint and glitter.** Candy, metallic and pearl, with flakes that flash."}
+      - {loop: prism-forge/bubbles, alt: "Soap bubbles rise slowly, each with the windows of the room mirrored in it, and their colours swirl and drain", caption: "**Soap bubbles.** Colours that swirl and drain by themselves."}
+      - {loop: prism-forge/coloured, alt: "A carafe, glasses and a bottle in the evening sun, four of them coloured; as the sun moves, their coloured light wanders over the table", caption: "**Coloured glass.** The glass, and the light it pours across the table."}
+
+  - type: embed
+    kicker: Everything inside
+    title: Look around
+    text:
+      - "All 107 materials and 24 shapes, each with its picture. Point at one, or tap it."
+    src: w/shelf.html?v=prism-forge/shelf
+    alt: "All 107 materials and 24 showcase shapes of PrismForge as pictures, each with its name and what it is"
+    width: 960
+    height: 570
+
+  - type: pair
+
+  - type: specs
+    kicker: Also in the tab
+    title: The rest of the toolbox
+    items:
+      - My Materials: "Keep what you made for every other file, with a picture of its own, and share the folder with your team."
+      - Upgrade plain glass: "Plain Blender glass in your scene becomes PrismForge glass in one click, and keeps its colour, IOR and textures."
+      - Showcase shapes: "24 of them at their real size, from glasses and bottles to eleven cuts of stone, a crystal ball and a prism, to try every material on."
+      - Plain nodes: "Nothing to bake. Files open and render without the add-on, also on a render farm."
+
+  - type: chips
+    kicker: Made for
+    title: Where it shines
+    items: [Product pictures, Drinks and bar scenes, Perfume and cosmetics, Jewellery, Bottles and labels, Archviz glass, Motion design, Props and stylised work]
+
+  - type: steps
+    kicker: Install
+    title: Your first glass in a minute
+    items:
+      - "Edit > Preferences > Get Extensions > Install from Disk, and pick the downloaded zip. Do not unzip it."
+      - "In the 3D View, press **N** and open the **PrismForge** tab."
+      - "Select your glass, or press **Add Showcase Shape** and take a tumbler. Click a thumbnail, then **Apply Material**."
+      - "**Drinks**: pick one, press **Pour**. **Logos, Labels & Lettering**: press **Add Logo**."
+      - "**Glass Studio > Sunlit Table** gives you a table, a camera and caustics. In your own scene, select the glass and press **Add Caustics**."
+      - "The first picture takes 10 to 20 seconds, while Blender prepares the shaders for your graphics card. It remembers them."
+
+  - type: faq
+    kicker: FAQ
+    title: Questions
+    items:
+      - "Does it work with my own models?": "Yes. Materials, logos, marks and caustics work on any mesh. To be filled, a glass needs a hollow with an opening; a glass modelled as a single surface gets a wall first. Plain Blender glass in your scene can be upgraded in one click, and keeps its colour, IOR and textures."
+      - "Do EEVEE and Cycles look the same?": "Close, not identical. The caustics, logos, marks, bubbles, metals, foils and paints are the same in both. Glass, gems and drinks follow the light in EEVEE too, with short cuts: the finest lines in thick bases and the smallest sparks of a gem are simpler, and a straw standing in a drink is not seen through it. The manual lists every difference."
+      - "Do caustics really work in EEVEE?": "Yes. They are worked out from the shape of your glass with Geometry Nodes and laid on the table as light, so they don't depend on the engine."
+      - "How fast is it?": "On an RTX 4060 a glass, a drink or a caustics rig takes about a second to add. The light on the table follows while you drag, with fewer rays than in the final render; both numbers are sliders. The very first picture takes 10 to 20 seconds while Blender prepares the shaders."
+      - "Does a file need the add-on to render?": "No. Materials, drinks, logos, marks and caustics are plain nodes saved in the file, so it opens and renders on any computer with Blender 5 and on render farms."
+      - "Can it make water or ice?": "No. PrismForge is made for glass and what is in it."
+      - "Which Blender versions?": "Tested on Blender 5.0, 5.1, 5.2 and 5.3. Older versions are not supported."
+      - "Can I use it for commercial work?": "Yes, use it on any project. The add-on code is licensed under GPL-3.0-or-later; your scenes and renders are yours."
+
+  - type: facts
+    kicker: Details
+    title: What you get
+    cards:
+      - title: Included
+        items: [The PrismForge add-on (zip), 107 materials in 9 categories, 21 drinks, 24 showcase shapes at real size, 4 studio sets, Demo scene, Documentation]
+      - title: Compatibility
+        items: [Blender 5.0 or newer, "Tested on 5.0, 5.1, 5.2 and 5.3", EEVEE and Cycles, The add-on code is licensed under GPL-3.0-or-later.]
+
+  - type: more
