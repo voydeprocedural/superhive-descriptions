@@ -1,0 +1,146 @@
+# Long description of LightBetter 0.2.0 (2026-12-25). The loops are films in site/media/lightbetter/, cut from the
+# promo film's window takes by light-better/marketing/film/lb_loops.py (loops.sh make) and, for the nine results,
+# lb_page_results.py (page_results.sh). They show once this repo is pushed to GitHub Pages.
+
+headline: Brighten the label. Keep the reflection. Your lights, better, measured.
+intro:
+  - "Lighting a shot usually goes like this: you raise a lamp to lift the label, and the reflection you liked burns out; you turn it down, and the label is dark again. **LightBetter** turns that around. You mark the camera view where it should be **brighter** or **darker** and what must **stay as it is**, and it finds new powers for the lights you already have."
+  - "Every number you see comes from a check render, before and after, light by light, with the reason for every change. **Apply** sets the new powers in one undo step. Make It Better never adds a light and never touches your materials."
+chips: [Your own lights, Measured by a check render, Cycles and EEVEE, One undo step, 5 new tools in 0.2.0]
+hero: {loop: lightbetter/hero, alt: "Blender's 3D view with a perfume bottle and the LightBetter sidebar: Inspect, then a Brighten mark on the label and Protect marks on the glint and the backdrop; Make It Better, a white line sweeps between before and after with the label brighter, and the table shows Label +1.50 EV with the protected areas within ±0.10 EV"}
+
+stats:
+  - "0": lights added by Make It Better
+  - "±0.1": EV a protected area may move
+  - "9": real renders in 9 Variations
+  - "4": lessons in your own scene
+
+sections:
+  - type: features
+    kicker: At a glance
+    title: What it does for you
+    items:
+      - Mark: "Brighten or Darken one area of the camera view, Protect up to two others, each with a value in EV."
+      - Make It Better: "New powers for your existing lights, between 0.25× and 4×, closest to the lighting you have."
+      - Proof: "A check render measures every mark: what you asked, what it got, and the limit when it cannot go further."
+      - Which Light?: "Click a point to see every light that reaches it, strongest first, with its share in percent."
+      - Light Doctor: "Says what holds a result back, the likely cause and one next step with a button."
+      - Quick Studio: "No lights yet? Three Area Lights sized to your subject, in three looks, all of them yours to edit."
+      - Light Mixer: "A slider for every lamp. The preview follows at once; a render checks the mix."
+      - 9 Variations: "The key moved left, front and right, the fill at −1, 0 and +1 EV: nine real renders to pick from."
+      - Place Highlight: "Click where a glint should be; a light is placed so its reflection lands there."
+      - Looks and Lessons: "Save the lighting of one shot and match it on another. Four short lessons in your own scene."
+
+  - type: feature
+    kicker: Three clicks
+    title: Mark it. Make it better. Apply.
+    text:
+      - "**Inspect Lighting** renders small previews of the camera's view in a hidden scene and measures how much light each lamp gives every pixel. Then you drag over the preview: **Brighten** the label, **Protect** the glint and the backdrop."
+      - "**Make It Better** solves for the powers and proves them with a check render. Drag the white line to compare; the table shows what you asked and what was measured for every mark. **What changed and why** gives one sentence per light. **Apply** is one undo step, **Cancel** leaves everything as it was."
+    media: {src: "https://voydeprocedural.github.io/superhive-descriptions/media/lightbetter/measured.jpg", alt: "The perfume bottle in Blender's camera view with a white before/after line across it, the marks Label +1.50 EV, Glint +0.04 EV and Backdrop +0.00 EV, and the LightBetter sidebar with the table of what was asked and what was measured, Apply and Cancel, and What changed and why"}
+
+  - type: gallery
+    kicker: Any situation
+    title: Darker, too far, locked
+    text:
+      - "Darken works the same way. Ask for more than the shot can give and LightBetter goes as far as it can and says why, in a sentence: “I could make Dial +1.73 EV. More would also darken Bezel beyond ±0.1 EV.” It never drops a protection to reach your wish."
+      - "**Which Light?** shows which lamp reaches a point. **Lock** keeps a light's power, and **Light Doctor** tells you when a locked light is what holds the result back."
+    items:
+      - {loop: lightbetter/darken, alt: "A café table: the cup is darkened by 1.49 EV while the latte and the window keep their brightness; Show Changes paints in blue where the frame got darker", caption: "**Darken.** The cup −1.49 EV, the latte and the window kept. **Show Changes** paints where it got darker."}
+      - {loop: lightbetter/limit, alt: "A watch in its box: +3 EV asked on the dial, the panel answers that +1.73 EV is the most without darkening the bezel; then +1.50 EV is reached", caption: "**The limit.** Ask too much, and it tells you how far it can go, and why."}
+      - {loop: lightbetter/which, alt: "A reading corner at dusk: Which Light? on the chair lists Reading 93%, Lamp 4%, Window 1%; Reading is locked, and the chair stops at +0.62 EV", caption: "**Which Light? and Lock.** Reading gives the chair 93% of its light. Locked, its power stays."}
+      - {loop: lightbetter/doctor, alt: "Light Doctor explains that the locked Reading light gives the chair most of its light; after unlocking it, Make It Better reaches +1.39 EV on the chair", caption: "**Light Doctor.** It says what holds the result back. Unlocked: the chair +1.39 EV."}
+
+  - type: feature
+    kicker: Nine shots
+    title: Asked, and measured
+    text:
+      - "Perfume, a watch, an interior at dusk, a bar, skincare, a ring, headphones in EEVEE, a café table and a tall bottle: each one lit by its own lamps, marked, and made better by LightBetter alone. The numbers are the check render's, and every protected area stayed within ±0.10 EV."
+    media: {loop: lightbetter/results, alt: "Nine product and interior shots one after another, each with a white line sweeping from before to after and what was asked and measured, such as Perfume Label +1.50 EV, Café Cup −1.49 EV, Ring Sapphire +1.39 EV"}
+
+  - type: pair
+
+  - type: feature
+    kicker: Light Mixer
+    title: Every lamp on a slider
+    text:
+      - "Open the **Light Mixer** and every analyzed light gets a slider from −2 to +2 EV, with Mute, Solo, Lock and light groups. The preview and the value on every mark follow at once, as an estimate from the measured shares."
+      - "**Check with a Render** measures the mix, estimate and render side by side: here the chair +1.23 EV estimated, +1.22 EV rendered. **Apply Mix** sets the powers in one undo step. A proposal of Make It Better opens in the Mixer to fine-tune it."
+    media: {loop: lightbetter/mixer, alt: "The reading corner with the Light Mixer open in the sidebar: the Reading slider goes up and the Window slider down, the preview brightens the chair at once, then a check render shows estimate +1.23 and render +1.22 EV"}
+
+  - type: feature
+    kicker: 9 Variations
+    title: Nine real renders to pick from
+    text:
+      - "The key light moves left, front-high and right of the subject, each with the fill at half, the same and double power: nine real renders in a 3×3 grid inside the camera frame, each with its measured key/fill ratio. Hover a tile to enlarge it, click to pick it, drag the line to compare it with your lighting."
+      - "Your lights stay where they are until **Apply**, which moves the key and sets the fill in one undo step."
+    media: {loop: lightbetter/variations, alt: "Headphones on a stone plinth: a grid of nine renders appears in the camera frame, one tile is picked, compared with the current lighting by a sweeping line, and applied"}
+
+  - type: feature
+    kicker: Place Highlight
+    title: Click where the glint should be
+    text:
+      - "Point at a glossy surface: LightBetter places a new light, or moves one of yours, so that its reflection lands on that spot, then checks with a render where the glint really lands and corrects it. On this ring it landed 0.1% of the frame from the click."
+      - "Small, medium or large, round, softbox or strip. On a rough or matte surface it says so honestly instead of guessing."
+    media: {loop: lightbetter/highlight, alt: "A sapphire ring in a red box: a click on the band, a render checks the glint 0.1% of the frame from the point, before and after are compared and the light is applied"}
+
+  - type: gallery
+    kicker: Looks, Studio and Lessons
+    title: Start fast, keep what works
+    text:
+      - "**Save & Transfer Look** saves the lighting of one shot by name and applies it to another subject of another size, seen by another camera; check renders match the brightness. Looks export and import as .json."
+      - "**Quick Studio** lights an empty scene with three editable Area Lights in three looks. The **Lessons** (Readable Label, Soft Shadow, Glass Edge and Rim Light) go step by step in your own scene, each ending with a measured before and after."
+    items:
+      - {loop: lightbetter/looks, alt: "The perfume bottle's lighting saved as a look, then applied to a taller pink bottle, matched within 0.04 EV", caption: "**Save & Transfer Look.** One shot's lighting on another bottle: matched within 0.04 EV."}
+      - {loop: lightbetter/studio, alt: "An empty dark scene with headphones: Quick Studio's Soft Product, Dark Luxury and Clean Catalog light it one after another", caption: "**Quick Studio.** Soft Product, Dark Luxury, Clean Catalog."}
+      - {loop: lightbetter/lesson, alt: "The café table with the Soft Shadow lesson: a shadow edge is marked, the light is rendered at ×1, ×2 and ×4 with the measured edge width, and one size is applied", caption: "**Lessons.** Soft Shadow: three light sizes, each edge measured."}
+
+  - type: specs
+    kicker: How it decides
+    title: Honest by design
+    items:
+      - Only power: "Make It Better changes only the power of the analyzed lights, 0.25× to 4×. Never exposure, materials, geometry, the World, colors or positions."
+      - Protection first: "When the wish would break a protection, it goes as far as it can and says so."
+      - Closest solution: "Of all the powers that do the job, it picks the one closest to your present lighting."
+      - Checked: "Every proposal gets its own render; if a protected area moved too far, Apply stays off and the panel says why."
+      - Linear light: "Brightness is measured on linear scene values, in your file's working color space; the pictures use your view transform."
+      - Your file is safe: "The preview renders in a hidden scene, the marks never reach the final render, and the tools that add a light ask first."
+
+  - type: chips
+    kicker: Made for
+    title: Who it helps
+    items: [Product renders, Packshots, Interiors and archviz, Jewelry and watches, Cosmetics, Learning to light]
+
+  - type: steps
+    kicker: Install
+    title: Up and running in a minute
+    items:
+      - "Edit > Preferences > Get Extensions, the menu at the top right > Install from Disk, and pick the downloaded zip. Or drag the zip into Blender."
+      - "In the 3D Viewport, open the sidebar with N and choose the LightBetter tab."
+      - "The panel shows the next step that fits your scene: choose a camera, add lights (or Quick Studio), Inspect Lighting."
+      - "Mark the preview: Brighten or Darken one area, Protect up to two. Press Make It Better, compare, Apply."
+      - "Or open LightBetter_Demo.blend: a perfume bottle with its marks in place. Press Inspect and Brighten Label."
+
+  - type: faq
+    kicker: FAQ
+    title: Questions
+    items:
+      - "Does it add lights or change my materials?": "Make It Better never does: only the power of the lights you have changes, and only after Apply. Quick Studio, 9 Variations, Place Highlight, Looks and the Lessons add or move lights only when you press their button, and ask first before they add one."
+      - "Does it work with EEVEE?": "Yes. Cycles measures fastest and most exactly, through Light Groups; EEVEE is measured light by light, and its shares are marked as approximate (≈)."
+      - "How long does it take?": "Inspect renders small previews of the camera's view, two to a few depending on the lights; the panel says beforehand how many and about how long. Esc or Stop ends it at any time."
+      - "What if it cannot reach what I asked?": "It goes as far as it can without breaking a protection, tells you the limit in a sentence, and Light Doctor suggests one next step."
+      - "Will my files render without the add-on?": "Yes. LightBetter changes normal light settings; the marks and previews never reach the final render, and nothing is needed on another computer or a render farm."
+      - "Which Blender versions?": "Blender 5.0 or newer. Tested on 5.0, 5.1, 5.2 and 5.3."
+      - "Do I need an internet connection or a strong graphics card?": "No. Everything runs on your computer with your own render device; nothing is downloaded and no AI model runs."
+      - "Can I use it for commercial work?": "Yes, on any project. The add-on code is licensed under GPL-3.0-or-later; your scenes and renders are yours."
+
+  - type: facts
+    kicker: Details
+    title: What you get
+    cards:
+      - title: Included
+        items: [The LightBetter add-on (zip), "Make It Better, Which Light?, Light Doctor and Quick Studio", "Light Mixer, 9 Variations, Place Highlight, Save & Transfer Look", Four interactive lessons, A demo file with its marks in place, Documentation]
+      - title: Compatibility
+        items: [Blender 5.0 or newer, "Tested on 5.0, 5.1, 5.2 and 5.3", Cycles and EEVEE, No special graphics card, The add-on code is licensed under GPL-3.0-or-later.]
+      - title: AI disclosure
+        items: ["AI coding tools helped write the add-on's code, directed, reviewed and tested by the author", "The add-on contains no AI model and needs no internet: every number is a measurement of a render on your computer", "Scenes, renders and films were made in Blender with the add-on"]

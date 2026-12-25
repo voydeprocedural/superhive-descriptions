@@ -47,6 +47,18 @@ categories:
 #   pairs         hand-picked products to recommend first (the "Pairs well with" card rotates through the first three)
 #   flag          optional ribbon on the card cover, e.g. NEW or BESTSELLER
 products:
+  - id: lightbetter
+    name: LightBetter
+    tagline: Find, Fix & Shape the Lighting of Your Shot
+    superhive: lightbetter
+    category: light
+    kind: Add-on
+    blender: "5.0+"
+    summary: Mark what should get brighter or darker and what must stay; one click finds new powers for the lights you already have and proves them with a check render. With a Light Mixer, 9 Variations, Place Highlight, Save & Transfer Look and lessons.
+    badges: [Measured by a check render, Your lights only, 5 tools in 0.2.0]
+    pairs: [gobolab, atmoslab, prism-forge]
+    flag: NEW
+    status: draft
   - id: prism-forge
     name: PrismForge
     tagline: Glass, Drinks, Logos & Caustics for EEVEE and Cycles
