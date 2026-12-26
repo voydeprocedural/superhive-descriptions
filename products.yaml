@@ -47,6 +47,18 @@ categories:
 #   pairs         hand-picked products to recommend first (the "Pairs well with" card rotates through the first three)
 #   flag          optional ribbon on the card cover, e.g. NEW or BESTSELLER
 products:
+  - id: interior-lab
+    name: InteriorLab
+    tagline: Real-Size Rooms, Furnished in One Click
+    superhive: interiorlab
+    category: tools
+    kind: Add-on
+    blender: "5.0+"
+    summary: Build rooms and homes from real measurements or a DXF or PDF plan and furnish them in one click, modern, classic or rustic, with kitchens made to measure, real sun, metered cameras and measured plan drawings.
+    badges: [Furnish Room, DXF and PDF plans, 160 pieces]
+    pairs: [gobolab, atmoslab, prism-forge]
+    flag: NEW
+    status: draft
   - id: craftwork
     name: Craftwork
     tagline: Any Picture, Made Into a Handmade Craft

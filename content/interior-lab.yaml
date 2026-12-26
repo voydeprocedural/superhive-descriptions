@@ -1,0 +1,133 @@
+# Long description of InteriorLab 1.0.0 (2026-12-26). Facts from interior-lab/docs/documentation.md. The loops are
+# films in site/media/interior-lab/: rendered on the RTX 5080 from interior-lab/tools/film_shots.py, the window ones
+# are Blender's own window at real speed (tools/store_film.py). They show once this repo is pushed to GitHub Pages.
+
+headline: Measure a room. Press one button. Photograph a furnished home.
+long_name: true
+intro:
+  - "**InteriorLab** builds rooms and homes from real measurements: type a room's inside size, draw the walls corner by corner, or read a DXF or PDF floor plan. You get real walls with real openings, floors, ceilings, skirting, storeys and stairs."
+  - "Then press **Furnish Room**. A sofa that faces the TV, armchairs of the same family, a rug under them, lamps with their light, curtains, art, plants, a kitchen made to measure with its splashback: each piece at its real size, with room to walk and nothing in front of a door. It takes about two seconds and needs no internet."
+chips: [Furnish Room, Built from measurements, DXF and PDF plans, Kitchens to measure, Real sun and window views, Plan drawings]
+hero: {loop: interior-lab/furnish, alt: "An empty sunlit living room with two tall windows. Piece by piece a rug, curtains, a sofa, a round marble table, two green armchairs, lamps, a painting and plants land in place while the camera glides past"}
+
+stats:
+  - 7: room types to furnish
+  - 3: styles, each one family
+  - 160: CC0 library pieces
+  - 67: surfaces at real size
+
+sections:
+  - type: features
+    kicker: At a glance
+    title: From a measurement to a photograph
+    items:
+      - Measure: "Rooms from their clear inside size, kept to the half millimetre. Walls are built with their openings, without booleans."
+      - Draw: "A wall pen that snaps to corners, right angles and whole centimetres, and takes typed lengths."
+      - Read a plan: "Walls, doors and windows from a DXF or a vector PDF, checked with one length you know."
+      - Furnish: "Seven room types in three styles, laid out by rules. Try Another gives a new arrangement; what you moved or locked stays."
+      - Fit: "Kitchens, wardrobes, shelves and bathrooms made to the wall they stand on, with flat or shaker doors."
+      - Light: "The sun by date, hour and place, lamps that bring their light, day and night saved by name."
+      - Frame: "Frame This Room places the camera the way an interior photographer would, and each camera meters its own room."
+      - Hand over: "Measured plans and a room schedule as PDF or SVG, quantities as a spreadsheet."
+
+  - type: feature
+    kicker: One click
+    title: Furnish Room
+    text:
+      - "Select a room, choose what it is for and a style, and press **Furnish Room**. The bed goes against a wall with a nightstand and a lamp on each side, the desk gets daylight from the side, the table gets its chairs and room to pull them out, the kitchen runs along one wall with the sink under the window."
+      - "Afterwards everything is ordinary furniture: move it, swap it, lock it, or press **Try Another**. A room too small for what its type needs says so and stays as it was. This is Blender's own window at real speed, in the EEVEE preview."
+    media: {loop: interior-lab/window, alt: "Blender's window with an empty living room and the InteriorLab sidebar. Furnish Room fills the room in modern style; a moment later it is refurnished in classic and then in rustic style"}
+
+  - type: gallery
+    kicker: Three styles
+    title: Modern, classic, rustic
+    text:
+      - "Each style is one family, so a room looks chosen by one person. Modern has a sofa with armchairs of its own make, a round marble table and walnut cabinets. Classic brings carved wood, a buttoned leather sofa, gilt frames and a chandelier. Rustic has cognac leather, scrubbed tables and rocking chairs."
+    items:
+      - {loop: interior-lab/classic, alt: "A classic living room with a dark buttoned sofa, carved armchairs, ochre curtains and a gilt-framed painting, the camera gliding past", caption: "**Classic.** The same room, the same windows, another life."}
+      - {loop: interior-lab/rustic, alt: "A rustic living room with a cognac leather sofa, a scrubbed wooden table, rocking chairs and white painted brick, the camera gliding past", caption: "**Rustic.** Cognac leather against white painted brick."}
+
+  - type: pair
+
+  - type: gallery
+    kicker: Made to measure
+    title: Kitchens in the style of the home
+    text:
+      - "Base and wall cabinets, worktop, sink, hob, oven, hood and a fridge housing, sized to the wall and the window. **Doors** are flat or shaker, a **Splashback** clads the wall behind the worktop, warm light sits under the wall cabinets, and any surface goes on any part. Wardrobes, shelves, basins, baths, showers and toilets are made the same way."
+    items:
+      - {loop: interior-lab/kitchen-classic, alt: "A navy shaker kitchen with white marble worktop and splashback, brass handles and a copper pot, the camera moving in", caption: "**Classic.** Navy shaker doors, marble and brass."}
+      - {loop: interior-lab/kitchen-rustic, alt: "A sage green shaker kitchen with an oak worktop and handmade cream tiles, the camera moving in", caption: "**Rustic.** Sage, an oak worktop and handmade tiles."}
+
+  - type: feature
+    kicker: Light
+    title: The sun where it really stands
+    text:
+      - "Set the date, the hour, the latitude and north, and the sun comes through the right window: white at noon, golden when it stands low. A garden, tall trees or a street of brick houses stands outside, a real 360 degree photo that only the camera sees, and a window never burns out to white."
+      - "Every camera meters its own room before a picture, the way a light meter does, so a dim bedroom and a sunny living room both come out right, and a dark green room stays dark green."
+    media: {loop: interior-lab/sun, alt: "A furnished living room through one afternoon: patches of sunlight wander across the floor, the rug and the table and the light turns from white to gold"}
+
+  - type: feature
+    kicker: Night
+    title: The same home after dark
+    text:
+      - "Each lamp the add-on places comes with its light. Save the day and the night as named lightings, each with its own exposure and white balance, and switch between them in one click."
+    media: {loop: interior-lab/night, alt: "A bedroom at night: two bedside lamps throw warm light on a sage green wall, a terracotta throw lies across the bed"}
+
+  - type: feature
+    kicker: Plans in, homes out
+    title: Read a plan, or draw one
+    text:
+      - "**Plan From a Drawing** reads a DXF from any CAD program or a vector PDF. A PDF only knows the paper, so the print scale is worked out from believable wall thicknesses and you confirm it with one length you know. What a drawing does not say stays listed until you confirm it."
+      - "Add storeys on the slab above and straight, L or U stairs worked out from the storey height. **Export Drawings** writes measured plans on A4 to A1 at the largest standard scale that fits, and **Quantities** gives floors, wall areas, skirting, openings and every piece as a spreadsheet."
+    media: {loop: interior-lab/home, alt: "Seen from above, five floors laid out like a plan; walls rise round them, doors and windows drop in, then every room fills with furniture"}
+
+  - type: specs
+    kicker: Library
+    title: What you can place
+    items:
+      - CC0 library: "About 160 Poly Haven pieces with their source and author: seating, tables, storage, lamps, plants, art, small things, kitchen and electronics."
+      - Made by the add-on: "Beds with cloth-simulated bedding, a sofa and its armchair, a table, a dining chair, a flat screen, lamps and canvas art, at any size and in any fabric."
+      - Your own models: "glTF, FBX, OBJ and .blend files come in at their real size and stay in your project."
+      - Surfaces: "Marble, quartz, terrazzo, oak and walnut in the leaf, parquet, handmade and metro tile, concrete, brick, plaster, paint, wallpaper, rugs and upholstery, at their real pattern size."
+      - Fixtures: "Sockets, switches, data and TV points, curtains that hang over their window, Roman blinds over a worktop."
+      - Locks: "Lock a size, a position or a finish. The lock holds against every route, even a neighbouring wall that moves."
+
+  - type: chips
+    kicker: Perfect for
+    title: Who it is for
+    items: [Interior designers, Architectural visualisation, Real estate listings, Film and ad sets, Furniture and product shots, Home renovation plans]
+
+  - type: steps
+    kicker: Quick start
+    title: Install and furnish your first room
+    items:
+      - "In Blender, open Edit > Preferences > Get Extensions, open the menu at the top right, choose Install from Disk and pick the InteriorLab zip."
+      - "Open the sidebar in the 3D View (N) and go to the InteriorLab tab, or press Open Studio for the full interface."
+      - "Type the room's inside width, length and height and press Create Room. Select a wall to add doors and windows."
+      - "Select the floor, choose a room type and a style and press Furnish Room."
+      - "Go to Shoot, press Frame This Room, then Render Picture. The three demo homes show finished projects."
+
+  - type: faq
+    kicker: FAQ
+    title: Questions
+    items:
+      - "Is it AI?": "No. Furnish Room is a set of layout rules that runs inside Blender, with no internet, no account and nothing downloaded while you work. Every piece ships in the add-on."
+      - "How long does furnishing take?": "About two seconds for a living room on an ordinary desktop PC. The film above is Blender's window at real speed."
+      - "Cycles or EEVEE?": "Both. The viewport and Quick Preview use EEVEE, Final uses Cycles, which traces the daylight through the windows. The room pictures on this page are Cycles; the window recordings are EEVEE."
+      - "Are the drawings construction documents?": "No. InteriorLab makes concept models, drawings and visualisations. Its plans are not verified construction documents and its quantities leave out waste and structure."
+      - "Does it read DWG?": "DWG is a closed format. Save the plan as DXF from your CAD program, or convert it with the free ODA File Converter."
+      - "Can I use the furniture in commercial work?": "Yes. The library is CC0 (Poly Haven), and the add-on's own furniture and surfaces are made for InteriorLab. The quantities list every piece with its licence."
+      - "Which Blender versions?": "Blender 5.0 or newer. It is tested on 5.0, 5.1, 5.2 and 5.3."
+
+  - type: facts
+    kicker: Details
+    title: What you get
+    cards:
+      - title: Included
+        items: [InteriorLab add-on (Blender extension), "Three furnished demo homes: modern, classic, rustic", User manual as PDF]
+      - title: Compatibility
+        items: [Blender 5.0 or newer, "Tested on 5.0, 5.1, 5.2 and 5.3", Cycles and EEVEE, "Pure Python, no binaries, works offline"]
+      - title: License
+        items: [The add-on code is licensed under GPL-3.0-or-later., "Library models, scanned textures and window views: Poly Haven, CC0."]
+
+  - type: more
