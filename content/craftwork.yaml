@@ -1,0 +1,158 @@
+# Long description of Craftwork 0.3.0 (2026-12-26). The loops are films in site/media/craftwork/, cut from the
+# promo film's Cycles shots and window takes by craft-lab/tools/film/cw_loops.py (loops.sh make). They show once
+# this repo is pushed to GitHub Pages. The YouTube film (esPwhKnSZW4) is private until it is published: it
+# must be public before this description goes live.
+
+headline: Pick a picture. Pick a craft. Watch it being made, stitch by stitch.
+intro:
+  - "Making a cross stitch, a knitted wall hanging or a stained glass window in 3D usually means modelling every stitch, loop and lead line by hand. **Craftwork** does it for you. Give it a drawing, a logo, a photo or what your scene camera sees, and it builds the craft the way it is made for real: 3D stitches of twisted floss, wool loops, beads, tiles, strips of paper and lead lines, finished the way the craft is shown, in a hoop, a frame, a light box or a book."
+  - "**Quick Look** sets up a finished piece in one click, **Try All Crafts** shows your picture in sixteen crafts side by side, and the animations show it being sewn, quilled, wound, opened or put together. When you like it, export the pattern, the cut files or the kit, and make it for real."
+chips: [24 crafts, 19 looks in one click, Watch it being made, Patterns to print, Cycles and EEVEE]
+hero: {loop: craftwork/hero, alt: "An embroidery hoop sewn stitch by stitch into a bunch of wildflowers, a pop-up book of a castle opening on a table, and a fox drawing stuffed into a plush toy"}
+video: esPwhKnSZW4
+
+stats:
+  - "24": crafts from one picture
+  - "19": finished looks in one click
+  - "16": crafts side by side
+  - "5": exports to make it for real
+
+sections:
+  - type: features
+    kicker: At a glance
+    title: What it does for you
+    items:
+      - 24 crafts: "Punch needle, cross stitch, embroidery, knitting, crochet, needlepoint, weaving, rug tufting, quilts, mosaic, sequins, stained glass, string art, wood inlay, enamel pins, paper quilling and more."
+      - Made the real way: "Every stitch, loop, bead, tile and strip is real 3D, laid down the way a maker lays it."
+      - Finished for real: "A wooden hoop, a gallery frame, a wall hanging, a cushion, a flag, a light box, a pop-up book, a plush toy, a jewellery box."
+      - Quick Look: "Nineteen finished pieces, each set up in one click. Your picture and your words stay."
+      - Try All Crafts: "Your picture in sixteen crafts side by side, lit alike, framed by one camera."
+      - It moves: "Animate Stitching with needle and thread, Animate Opening, Animate Assembly and Showcase Loop."
+      - A video becomes a craft: "Worked anew for every step, like a stop-motion film."
+      - On your own things: "Lay on Object puts a craft on your bag, mug or character, and it bends with the rig."
+      - Object to Yarn: "Any 3D object covered in crochet or knitting stitches that follow its shape and move with it."
+      - Make it for real: "Charts with a key, SVG cut files in real size, a pop-up kit, a sewing pattern and pin artwork."
+
+  - type: feature
+    kicker: One click
+    title: Pick a picture. Pick a craft. Build.
+    text:
+      - "Click one of the seven samples, or pick your own picture or video. Open **Quick Look** and choose a finished piece, such as Embroidery Hoop, Plush Toy, Pop-up Book or Stained Glass: it sets the style, the frame, the border and the thread for you. **Build Diorama** puts it in your scene with its frame, two lights and a camera."
+      - "It stays yours to change: **Gap**, **Thickness** and **Round Edges** move live, a click on a colour recolours a layer, **Change Style** turns every layer into another craft, and **Animate Stitching** keyframes the work being sewn, with the needle going in and out of the cloth."
+    media: {loop: craftwork/oneclick, alt: "Blender with the Craftwork sidebar: the Little Fox sample is picked, Quick Look opens its list of nineteen pieces, Embroidery Hoop is chosen, Build Diorama makes the fox in a hoop, and Animate Stitching sews it again with a needle"}
+
+  - type: feature
+    kicker: One picture
+    title: 24 crafts, each made its own way
+    text:
+      - "The same drawing of a fox in all 24. Cross stitch puts one X of twisted floss on every square of Aida cloth, needlepoint a slanted tent stitch, fuse beads a bead with its hole showing, mosaic a glazed tile set in grout. Embroidery gives every shape the stitch an embroiderer would pick: French knots for small spots, stem stitch along thin lines, fishbone for leaves, satin for big areas."
+      - "Each one is finished the way it is shown for real: embroidery in a wooden hoop, knitting, weaving and quilts hung from a dowel, needlepoint framed, stained glass in a window with daylight behind it, paper cut glowing in a light box."
+    media: {loop: craftwork/crafts, alt: "A fox drawing, then the same fox in 24 crafts one after another, each named with its number: punch needle, cross stitch, embroidery, knitting, crochet, needlepoint, fuse beads, weaving, rug tufting, diamond painting, mosaic, sequins, patchwork quilt, plush fabric, felt, yarn, clay, paper cut, paper quilling, cartoon, string art, stained glass, enamel pin and wood inlay"}
+
+  - type: pair
+
+  - type: gallery
+    kicker: Made the real way
+    title: From strips of paper to lead and glass
+    text:
+      - "Some crafts are more than stitches on cloth. Craftwork builds them the way they are made; each of these began with its Quick Look."
+    items:
+      - {loop: craftwork/quill, alt: "A paper quilling fox in a white box frame: strips of coloured paper are rolled into coils and glued on edge, one after the other", caption: "**Paper Quilling.** Strips of paper on edge; Animate Quilling rolls and glues them."}
+      - {loop: craftwork/popup, alt: "A pop-up book of a castle with hills, trees and a path, standing open on a wooden table", caption: "**Pop-up Book.** The layers stand up as the book opens; Animate Opening makes the film."}
+      - {loop: craftwork/plush, alt: "A knitted fox plush toy with button eyes sitting on a wooden bench in front of a wall", caption: "**Plush Toy.** A drawing cut out, sewn and stuffed, in plush fabric or, as here, knitted."}
+      - {loop: craftwork/pin, alt: "An enamel pin of the fox with gold-coloured metal lines on a printed card", caption: "**Enamel Pin.** Metal lines, soft or hard enamel, on a card or a jacket."}
+      - {loop: craftwork/inlay, alt: "A walnut jewellery box with the fox inlaid in different woods on its lid; the lid opens to a red velvet lining and closes again", caption: "**Wood Inlay.** Every colour another wood, on the lid of a jewellery box that opens."}
+      - {loop: craftwork/glass, alt: "A stained glass window of wildflowers with dark lead lines, daylight shining through it", caption: "**Stained Glass.** Lead lines and glass, with the daylight shining through."}
+      - {loop: craftwork/lightbox, alt: "A paper-cut light box of a volcano under a big moon with a river of lava, glowing from inside in a dim room", caption: "**Light Box.** Paper layers lit from inside by a warm LED strip."}
+      - {loop: craftwork/string, alt: "String art of an eye: one dark thread is wound from nail to nail round a white board until the eye appears", caption: "**String Art.** One thread wound nail to nail; the nail order prints on A4."}
+
+  - type: gallery
+    kicker: It moves
+    title: Every piece can move
+    text:
+      - "**Animate Stitching** sews the work stitch by stitch, the filling first and the outlines last. **Animate Assembly** flies the layers in, the farthest first. **Showcase Loop** swings the camera slowly round any piece, so a render is a short video that loops. Everything renders without the add-on."
+      - "A **video** becomes a craft that moves: every step is stitched, knitted or cut anew, as in a stop-motion film. Try it with the Goldfish (Film) sample."
+    items:
+      - {loop: craftwork/assembly, alt: "An empty box frame on a wall: paper layers of a sunset landscape fly in one after the other and settle", caption: "**Animate Assembly.** The layers fly into place, the farthest first."}
+      - {loop: craftwork/flag, alt: "An embroidered flag with a goldfish waving from a wooden pole; the fish swims as the picture changes from step to step", caption: "**A video as a craft.** The Goldfish film stitched anew for every step, on a flag in the wind."}
+      - {loop: craftwork/cushion, alt: "A punch needle cushion of the fox leaning on a wall, the camera swinging slowly round it", caption: "**Showcase Loop.** A slow camera swing round any piece, ready to render as a loop."}
+      - {loop: craftwork/whale, alt: "A whale covered in blue crochet stitches, its tail moving up and down with its rig", caption: "**Object to Yarn.** Any 3D object in crochet that moves with its rig."}
+
+  - type: gallery
+    kicker: On your own things
+    title: Laid on a vase, ironed onto denim
+    text:
+      - "**Lay on Object** puts a craft on something of your own, a bag, a T-shirt, a mug, a character: it runs round the shape and from then on moves and bends with it, rig and all. **Lay Again** adjusts it, **Lift Off** takes it off."
+      - "The **Iron-on Patch** look cuts a logo or a drawing round its outline, overlocks a shiny edge round it and irons it onto denim. **Object to Yarn** covers any object, a character, an animal, a logo, in crochet or knitting stitches that follow its shape."
+    items:
+      - {loop: craftwork/vase, alt: "A cross stitch of wildflowers laid on a dark teal vase, following its curved surface as the camera moves", caption: "**Lay on Object.** A cross stitch that follows the curve of a vase."}
+      - {loop: craftwork/patch, alt: "An embroidered fox patch with a dark overlocked edge ironed onto blue denim", caption: "**Iron-on Patch.** Embroidery with a merrow edge, ironed onto denim."}
+
+  - type: feature
+    kicker: Try All Crafts
+    title: Not sure which craft? Try them all
+    text:
+      - "**Try All Crafts** builds your picture in sixteen crafts at once: embroidery, an iron-on patch, cross stitch, punch needle, knitting, sequins, a quilt, mosaic, stained glass, an enamel pin, a wood inlay, string art, a paper diorama, paper quilling, a light box and a plush toy."
+      - "They stand in rows of four with their names under them, in front of one wall, lit alike and framed by one camera, so one render shows them all. Your settings stay as they are: pick the one you like and build it on its own."
+    media: {loop: craftwork/tryall, alt: "A click on Try All Crafts, then a render of sixteen versions of the fox on one wall, in rows of four with their names, the camera moving slowly over them"}
+
+  - type: feature
+    kicker: Make it for real
+    title: Patterns, cut files and kits to print
+    text:
+      - "**Export Pattern** prints a pattern to work from: for cross stitch and the other charted crafts a PDF of A4 pages with the whole picture, a key with a symbol, a plain name, a colour code and the number of stitches for every colour, and the chart itself; for cross stitch also the skeins each colour takes. Stained glass gets a cartoon at full size, string art the order of the nails, paper quilling every strip, wood inlay every line of the saw."
+      - "**Export Cut Files** saves the layers of paper, felt and the other layered crafts as SVG files in real size, for a cutting machine or a laser. **Export Pop-up Kit** prints the pages of a pop-up book and every layer with its flap. **Export Sewing Pattern** prints the pieces to sew a plush toy from real cloth. **Export Pin Artwork** saves the SVG and the proof a pin maker asks for."
+    media: {loop: craftwork/exports, alt: "Printed pages on a dark desk, one export after another: a cross stitch chart of the fox with its key, sixteen coloured SVG cut sheets, a pop-up kit of the castle, a sewing pattern of the fox plush toy and the enamel pin artwork with its proof"}
+
+  - type: specs
+    kicker: Settings
+    title: Make it yours
+    items:
+      - Separate By: "Color for illustrations and logos, Brightness for silhouettes and sunsets, Depth Map for photos and scenes."
+      - Layers and Colors: "How many layers to cut; Flat gives every layer one colour, Photo prints the picture on them."
+      - Stitches: "How many stitches, beads, drills or tiles go across the picture. 60 to 120 looks hand-stitched."
+      - Thread and Fabric: "Cotton, Silk, Metallic or hand-dyed Variegated thread; Aida for cross stitch, linen, calico or tulle for embroidery."
+      - Frame: "Auto, Embroidery Hoop, Wall Hanging, Cushion, Plush Toy, Pop-up Book, Flag, Box Frame, Gallery Frame, Light Box, Patch or None."
+      - Words and Border: "A name, a date or a saying stitched with the picture, and a sampler border of hearts, flowers or stars."
+      - Live in the Diorama panel: "Gap, Thickness, Round Edges, Pile, Stitch Height and more change at once and can be keyframed."
+      - Recolour: "Click a colour swatch to recolour a layer; Apply Colours sews its stitches in the new colour, and the exported pattern follows."
+
+  - type: chips
+    kicker: Made for
+    title: Who it helps
+    items: [Mockups for craft shops, Patterns to sell or stitch, Cosy scenes and games, "Children's books", Gifts from a drawing, Logos as patches and pins]
+
+  - type: steps
+    kicker: Install
+    title: Up and running in a minute
+    items:
+      - "Download craftwork-0.3.0.zip from your Superhive library. Do not unzip it."
+      - "Drag the zip into the Blender window, or go to Edit > Preferences > Get Extensions, open the menu at the top right and choose Install from Disk."
+      - "The add-on is enabled at once. In the 3D Viewport, open the sidebar with N and choose the Craftwork tab."
+      - "Click a sample, or pick your own picture or video with the folder button."
+      - "Open Quick Look and pick a finished piece, or choose a Style and a Frame yourself."
+      - "Click Build Diorama: the piece appears with its frame, two lights and a camera. Render it."
+
+  - type: faq
+    kicker: FAQ
+    title: Questions
+    items:
+      - "What kind of picture works best?": "Drawings, logos and illustrations with clear shapes and flat colours. Photos and scenes work too, best with a depth map; for a plush toy, a drawing on a plain background or a PNG with a transparent one."
+      - "Does it work with EEVEE?": "Yes, every craft works in EEVEE and Cycles. A light box glows best in Cycles, where the light shines through every layer."
+      - "Will my files render without the add-on?": "Yes. Every setting lives in the scene as ordinary materials, custom properties and simple drivers, and the animations are keyframes, so a saved file renders on another computer or a render farm."
+      - "Can I make the piece for real?": "Yes. Export a chart to stitch from, SVG cut files in real size, a pop-up kit, a sewing pattern or pin artwork. We have not had a pin made from the artwork yet: let your pin maker check the file before you order."
+      - "How long does a build take?": "It depends on the craft and the picture. A large photo with a depth map is ready for cross stitch and the other charted crafts in about 4 seconds. Try All Crafts builds sixteen crafts at once and takes a while; the mouse cursor counts up as it works."
+      - "Which Blender versions?": "Blender 5.0 or newer. Tested on 5.0, 5.1, 5.2 and 5.3."
+      - "Does it need the internet or an AI model?": "No. Everything runs on your computer; nothing is downloaded and no AI model runs."
+      - "Can I use it for commercial work?": "Yes, on any project. The add-on code is licensed under GPL-3.0-or-later; your pictures, scenes and renders are yours."
+
+  - type: facts
+    kicker: Details
+    title: What you get
+    cards:
+      - title: Included
+        items: [The Craftwork add-on (zip), "24 crafts and 19 Quick Looks", "7 samples drawn by the add-on, one of them a film", "Try All Crafts, Showcase Loop and the animations", "Lay on Object and Object to Yarn", "Five exports to make it for real", Documentation]
+      - title: Compatibility
+        items: [Blender 5.0 or newer, "Tested on 5.0, 5.1, 5.2 and 5.3", Cycles and EEVEE, No internet connection, The add-on code is licensed under GPL-3.0-or-later.]
+      - title: AI disclosure
+        items: ["AI coding tools helped write the add-on's code, directed, reviewed and tested by the author", "The add-on contains no AI model and needs no internet", "The cover picture is an illustration made with an image model; every other gallery image and film shows real results of the add-on: renders and recordings made in Blender, and pages it exported"]

@@ -47,6 +47,18 @@ categories:
 #   pairs         hand-picked products to recommend first (the "Pairs well with" card rotates through the first three)
 #   flag          optional ribbon on the card cover, e.g. NEW or BESTSELLER
 products:
+  - id: craftwork
+    name: Craftwork
+    tagline: Any Picture, Made Into a Handmade Craft
+    superhive: craftwork
+    category: tools
+    kind: Add-on
+    blender: "5.0+"
+    summary: Turn a picture into one of 24 handmade crafts in 3D, from cross stitch, knitting and embroidery to stained glass, wood inlay and pop-up books; watch it being made, and print the pattern to make it for real.
+    badges: [24 crafts from one picture, Watch it being sewn, Patterns to print]
+    pairs: [depthforge, weave-it, gobolab]
+    flag: NEW
+    status: draft
   - id: lightbetter
     name: LightBetter
     tagline: Find, Fix & Shape the Lighting of Your Shot
